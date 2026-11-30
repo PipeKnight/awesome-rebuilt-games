@@ -6,7 +6,7 @@ Discover decompiled, recompiled, reimplemented and ported games. See images, sup
 
 [Game data sources](RESOURCES.en.md) · [Contribute](CONTRIBUTING.md)
 
-189 showcase projects · 89 browser links.
+190 showcase projects · 89 browser links.
 
 Ready-to-run projects and source builds are listed separately. Build entries state the platforms, instructions and original files required; compiling may still require a ROM or game data.
 
@@ -16,13 +16,11 @@ Ready-to-run projects and source builds are listed separately. Build entries sta
 
 Today's additions are listed first; the remaining games follow the detail sections. Select a game to jump to its details.
 
-### Today's additions (2026-11-11)
+### Today's additions (2026-11-30)
 
 | Game | Access | Genre |
 | --- | --- | --- |
-| [Teenage Mutant Ninja Turtles (1989) · Native Port](#game-tmnt-port) | Source build | Action &amp; adventure |
-| [TimeSplitters 2 · Native PC Port](#game-timesplitters2-native) | Source build | Shooters &amp; bullet hell |
-| [Midnight Club 3: DUB Edition Remix · mc3-web](#game-mc3-web) | Source build / browser | Racing &amp; driving |
+| [Baroque · Native PC Port](#game-baroque-native) | Source build | Role-playing |
 
 ### Run in browser
 
@@ -36,8 +34,8 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [The Simpsons: Hit &amp; Run · Three.js reconstruction](#game-hit-run-vheissu) | Browser | Action &amp; adventure |
 | [Cut the Rope DX](#game-cuttherope-dx) | Browser | Puzzle &amp; casual |
 | [Aerofoil · Glider PRO](#game-aerofoil) | Browser | Platformers |
-| [Pokémon Claude Red](#game-pokemon-claude-red) | Browser | Role-playing |
 | [The Binding of Isaac: Repentance+ · The Browsing of Isaac](#game-browsing-isaac) | Browser | Shooters &amp; bullet hell |
+| [Pokémon Claude Red](#game-pokemon-claude-red) | Browser | Role-playing |
 | [SimGolf · OpenSGolf](#game-opensgolf) | Browser | Simulation, management &amp; building |
 | [Weltendämmerung](#game-weltendaemmerung) | Browser | Strategy &amp; tower defense |
 | [Battle City](#game-battlecity) | Browser | Shooters &amp; bullet hell |
@@ -77,8 +75,8 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Total Annihilation · Nanolathe](#game-nanolathe) | Browser demo | Strategy &amp; tower defense |
 | [Quake II · Qwasm2](#game-qwasm2) | Browser demo | Shooters &amp; bullet hell |
 | [Quake · Qwasm](#game-qwasm) | Browser demo | Shooters &amp; bullet hell |
-| [Arx Fatalis · Arxwasm demo](#game-arxwasm) | Browser demo | Role-playing |
 | [Doom · Dwasm](#game-dwasm) | Browser demo | Shooters &amp; bullet hell |
+| [Arx Fatalis · Arxwasm demo](#game-arxwasm) | Browser demo | Role-playing |
 | [Return to Castle Wolfenstein · Wwasm](#game-wwasm) | Browser demo | Shooters &amp; bullet hell |
 | [Diablo (diablo_web)](#game-web-diablo) | Browser demo | Role-playing |
 | [Half-Life and Counter-Strike 1.6 (WebXash)](#game-web-half-life-and-counter-strike-1-6-webxash) | Browser demo | Shooters &amp; bullet hell |
@@ -146,11 +144,11 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Mortal Kombat: Shaolin Monks · OpenShao](#game-openshao) | Source build | Action &amp; adventure |
 | [Namco 2x Systems · arcade reconstructions](#game-namco-2x-systems) | Source build | Arcade collections &amp; party |
 | [Crash Team Racing · High Octane](#game-ctr-high-octane) | Source build / browser | Racing &amp; driving |
-| [Dead or Alive Xtreme Beach Volleyball · native port](#game-doaxvb-native) | Source build | Sports |
-| [Midtown Madness · Open1560](#game-open1560) | Source build | Racing &amp; driving |
-| [Diddy Kong Racing · Golden Balloon](#game-goldenballoon) | Source build / browser | Racing &amp; driving |
-| [Zelda II: The Adventure of Link · z2rs](#game-troyedwardsjr-z2rs) | Source build / browser | Role-playing |
 | [Gran Turismo 2 · PC / Browser](#game-gt2-pc) | Source build / browser | Racing &amp; driving |
+| [Dead or Alive Xtreme Beach Volleyball · native port](#game-doaxvb-native) | Source build | Sports |
+| [Diddy Kong Racing · Golden Balloon](#game-goldenballoon) | Source build / browser | Racing &amp; driving |
+| [Midtown Madness · Open1560](#game-open1560) | Source build | Racing &amp; driving |
+| [Zelda II: The Adventure of Link · z2rs](#game-troyedwardsjr-z2rs) | Source build / browser | Role-playing |
 | [Dune II · Dune Dynasty](#game-dune-dynasty) | Source build | Strategy &amp; tower defense |
 | [Tekken Tag Tournament 2 · Shihab PC port](#game-tekken-tag2-shihab) | Source build | Fighting |
 | [Gravity Rush 2 · native PC port](#game-gravity-rush2-pc) | Source build | Action &amp; adventure |
@@ -172,24 +170,26 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Killzone 2 · Project Pyrrhus](#game-pyrrhus) | Source build | Shooters &amp; bullet hell |
 | [Xenogears · Weltall](#game-weltall) | Source build | Role-playing |
 | [Metroid Prime 2: Echoes · Echoes Unbound](#game-echoes-unbound) | Source build | Action &amp; adventure |
+| [Kingdom Hearts: Chain of Memories · ReKHCoM](#game-rekhcom) | Source build / browser | Role-playing |
 | [Resident Evil Code: Veronica X · PS3 recompilation](#game-code-veronica-ps3-recomp) | Source build | Action &amp; adventure |
 | [Capcom arcade recompilations · CPS-2 Recomp](#game-cps2-recomp) | Source build | Arcade collections &amp; party |
 | [Super Smash Bros. for Wii U · Smash 4 PC](#game-smash4pc) | Source build | Fighting |
-| [Kingdom Hearts: Chain of Memories · ReKHCoM](#game-rekhcom) | Source build / browser | Role-playing |
 | [Need for Speed: Underground 2 · Apple Silicon port](#game-nfsu2-mac) | Source build | Racing &amp; driving |
 | [F-Zero · F-Zero Forever](#game-fzero-forever) | Source build | Racing &amp; driving |
 | [DX-Ball 1.07](#game-dx-ball) | Source build | Puzzle &amp; casual |
 | [007: Everything or Nothing · PC Recompilation](#game-007-eon) | Source build | Action &amp; adventure |
 | [Odin Sphere Leifthrasir · PC port](#game-odin-sphere-pc) | Source build | Role-playing |
+| [Teenage Mutant Ninja Turtles (1989) · Native Port](#game-tmnt-port) | Source build | Action &amp; adventure |
 | [Torchlight · Rekindled](#game-torchlight-rekindled) | Source build | Role-playing |
 | [Killzone 3 · Project Helghast early port](#game-killzone3-helghast) | Source build | Shooters &amp; bullet hell |
 | [Stunts HD](#game-stunts-hd) | Source build / browser | Racing &amp; driving |
 | [Formula One Championship Edition · F1 CE Recomp](#game-f1-ce-recomp) | Source build | Racing &amp; driving |
 | [Need for Speed: Carbon · SpeedBreaker Carbon](#game-speedbreaker-carbon) | Source build | Racing &amp; driving |
 | [Legend of Legaia](#game-legaia) | Source build / browser | Role-playing |
-| [Touhou 9.5: Shoot the Bullet](#game-th095) | Source build | Shooters &amp; bullet hell |
 | [Command &amp; Conquer: Zero Hour · NewShoes](#game-newshoes) | Source build / browser | Strategy &amp; tower defense |
+| [Touhou 9.5: Shoot the Bullet](#game-th095) | Source build | Shooters &amp; bullet hell |
 | [Twisted Metal: Black · The Bozos](#game-tmb-bozos) | Source build | Racing &amp; driving |
+| [TimeSplitters 2 · Native PC Port](#game-timesplitters2-native) | Source build | Shooters &amp; bullet hell |
 | [SegaSonic The Hedgehog · native port](#game-segasonic-native) | Source build | Platformers |
 | [X-Men 2: Clone Wars · XMen2 PC](#game-xmen2-pc) | Source build | Action &amp; adventure |
 | [Mirror’s Edge for iPad · Glassline](#game-glassline) | Source build | Platformers |
@@ -206,6 +206,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Muppet RaceMania · Recompiled](#game-muppet-racemania) | Source build | Racing &amp; driving |
 | [Mario Strikers Charged · PS Vita](#game-strikers-charged-vita) | Source build | Sports |
 | [Stunt Race FX · Mabec enhanced port](#game-stunt-race-fx-mabec) | Source build | Racing &amp; driving |
+| [Midnight Club 3: DUB Edition Remix · mc3-web](#game-mc3-web) | Source build / browser | Racing &amp; driving |
 | [Ultima VI — Amiga port](#game-ultima6) | Source build / browser | Role-playing |
 | [GunZ: The Duel · GunZRs](#game-gunzrs) | Source build | Shooters &amp; bullet hell |
 | [American McGee’s Alice · Alice Web](#game-alice-web) | Source build / browser | Action &amp; adventure |
@@ -351,35 +352,35 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
    [↑ Back to directory](#game-index)
 
-9. <a name="game-pokemon-claude-red"></a>**Pokémon Claude Red**
+9. <a name="game-browsing-isaac"></a>**The Binding of Isaac: Repentance+ · The Browsing of Isaac**
 
-   <a href="https://claudered.dev"><img src="https://raw.githubusercontent.com/levy-street/pokemon-claude-red/media/screens/title.png" width="760" alt="Upstream title screen"></a>
+   <a href="https://tboi.online"><img src="assets/screenshots/browsing-isaac-entry.jpg" width="760" alt="Opening sequence displayed by the current page"></a>
 
-   <sub>Upstream title screen <a href="https://raw.githubusercontent.com/levy-street/pokemon-claude-red/media/screens/title.png">Image source</a></sub>
+   <sub>Opening sequence displayed by the current page <a href="https://tboi.online">Image source</a></sub>
 
-   Travel from Pallet Town across Kanto, catch Pokémon and challenge Gym Leaders in an author-reported Claude-built JavaScript reconstruction with desktop and mobile browser support.
+   A browser edition statically recompiled from the Windows executable to WASM, with randomized dungeons, shooting and item combinations.
 
-   **Platforms:** Desktop and mobile browsers
+   **Platforms:** Desktop or mobile browser
 
-   **Run:** Open the link and follow the on-screen prompt to enable sound and start; registration is optional.
+   **Run:** Open tboi.online, wait for the initial load and introduction, then start from the game menu.
 
-   [**Open browser edition**](https://claudered.dev) · [Project source](https://github.com/levy-street/pokemon-claude-red)
+   [**Open browser edition**](https://tboi.online) · [Project information](https://github.com/chiikabu/the-browsing-of-isaac)
 
    [↑ Back to directory](#game-index)
 
-10. <a name="game-browsing-isaac"></a>**The Binding of Isaac: Repentance+ · The Browsing of Isaac**
+10. <a name="game-pokemon-claude-red"></a>**Pokémon Claude Red**
 
-    <a href="https://tboi.online"><img src="assets/screenshots/browsing-isaac-entry.jpg" width="760" alt="Opening sequence displayed by the current page"></a>
+    <a href="https://claudered.dev"><img src="https://raw.githubusercontent.com/levy-street/pokemon-claude-red/media/screens/title.png" width="760" alt="Upstream title screen"></a>
 
-    <sub>Opening sequence displayed by the current page <a href="https://tboi.online">Image source</a></sub>
+    <sub>Upstream title screen <a href="https://raw.githubusercontent.com/levy-street/pokemon-claude-red/media/screens/title.png">Image source</a></sub>
 
-    A browser edition statically recompiled from the Windows executable to WASM, with randomized dungeons, shooting and item combinations.
+    Travel from Pallet Town across Kanto, catch Pokémon and challenge Gym Leaders in an author-reported Claude-built JavaScript reconstruction with desktop and mobile browser support.
 
-    **Platforms:** Desktop or mobile browser
+    **Platforms:** Desktop and mobile browsers
 
-    **Run:** Open tboi.online, wait for the initial load and introduction, then start from the game menu.
+    **Run:** Open the link and follow the on-screen prompt to enable sound and start; registration is optional.
 
-    [**Open browser edition**](https://tboi.online) · [Project information](https://github.com/chiikabu/the-browsing-of-isaac)
+    [**Open browser edition**](https://claudered.dev) · [Project source](https://github.com/levy-street/pokemon-claude-red)
 
     [↑ Back to directory](#game-index)
 
@@ -1017,23 +1018,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
     [↑ Back to directory](#game-index)
 
-50. <a name="game-arxwasm"></a>**Arx Fatalis · Arxwasm demo**
-
-    <a href="https://wasm.continuation-labs.com/arxdemo/"><img src="assets/screenshots/arxwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
-
-    <sub>Current demo launcher/loading page <a href="https://wasm.continuation-labs.com/arxdemo/">Image source</a></sub>
-
-    An experimental WASM port of Arx Libertatis using the Arx Fatalis demo for dungeon exploration, combat and spellcasting.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the demo page and wait for loading; the author states about 150 MB on first load and recommends desktop browsers.
-
-    [**Open browser edition**](https://wasm.continuation-labs.com/arxdemo/) · [Project information](https://github.com/gabrielcuvillier/arxwasm)
-
-    [↑ Back to directory](#game-index)
-
-51. <a name="game-dwasm"></a>**Doom · Dwasm**
+50. <a name="game-dwasm"></a>**Doom · Dwasm**
 
     <a href="https://dwasm.m-h.org.uk/"><img src="assets/screenshots/dwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
 
@@ -1048,6 +1033,22 @@ Today's additions are listed first; the remaining games follow the detail sectio
     **Required files:** Running your own retail game or mods requires the corresponding IWAD and patch files.
 
     [**Open browser edition**](https://dwasm.m-h.org.uk/) · [Project information](https://github.com/GMH-Code/Dwasm)
+
+    [↑ Back to directory](#game-index)
+
+51. <a name="game-arxwasm"></a>**Arx Fatalis · Arxwasm demo**
+
+    <a href="https://wasm.continuation-labs.com/arxdemo/"><img src="assets/screenshots/arxwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
+
+    <sub>Current demo launcher/loading page <a href="https://wasm.continuation-labs.com/arxdemo/">Image source</a></sub>
+
+    An experimental WASM port of Arx Libertatis using the Arx Fatalis demo for dungeon exploration, combat and spellcasting.
+
+    **Platforms:** Desktop browser
+
+    **Run:** Open the demo page and wait for loading; the author states about 150 MB on first load and recommends desktop browsers.
+
+    [**Open browser edition**](https://wasm.continuation-labs.com/arxdemo/) · [Project information](https://github.com/gabrielcuvillier/arxwasm)
 
     [↑ Back to directory](#game-index)
 
@@ -2159,7 +2160,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-114. <a name="game-doaxvb-native"></a>**Dead or Alive Xtreme Beach Volleyball · native port**
+114. <a name="game-gt2-pc"></a>**Gran Turismo 2 · PC / Browser**
+
+     <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/main/docs/images/cockpit-0.5.0.png" width="760" alt="Project image supplied by the author"></a>
+
+     <sub>Project image supplied by the author <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md">Image source</a></sub>
+
+     A desktop and browser port of Gran Turismo 2 with Arcade and Simulation modes.
+
+     **Platforms:** Windows / macOS / Linux
+
+     **Run:** Use the platform build scripts in the README; docs/WEB.md covers the browser build. Select your full BIN at launch.
+
+     **Required files:** Your own complete 2352-byte-sector BIN; browser VR and multiplayer are unavailable.
+
+     [**Build instructions**](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md) · [Project information](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) · [Browser entry · check file requirements](https://ydubr-gt2.surge.sh)
+
+     [↑ Back to directory](#game-index)
+
+115. <a name="game-doaxvb-native"></a>**Dead or Alive Xtreme Beach Volleyball · native port**
 
      <a href="https://github.com/NoRain211/doaxvb-re/blob/main/docs/building.md"><img src="https://github.com/NoRain211/doaxvb-re/releases/download/readme-media/doaxbv-match.jpg" width="760" alt="Native-port volleyball screenshot supplied by the upstream README"></a>
 
@@ -2174,24 +2193,6 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own supported US Xbox game ISO; Windows setup needs internet access to obtain llvm-mingw and other build tools on first use.
 
      [**Build instructions**](https://github.com/NoRain211/doaxvb-re/blob/main/docs/building.md) · [Project source](https://github.com/NoRain211/doaxvb-re)
-
-     [↑ Back to directory](#game-index)
-
-115. <a name="game-open1560"></a>**Midtown Madness · Open1560**
-
-     <a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/0x1F9F1/Open1560/master/extra/preview.png" width="760" alt="Upstream city driving preview"></a>
-
-     <sub>Upstream city driving preview <a href="https://github.com/0x1F9F1/Open1560">Image source</a></sub>
-
-     Drive and race through city streets in a partial reimplementation of Midtown Madness preview build 1560, retaining assembly for functions not yet rewritten.
-
-     **Platforms:** Windows
-
-     **Run:** Extract the upstream release into the game folder and run Open1560.exe. To build, use VS2022 C++ and premake5 with your game directory to generate the solution.
-
-     **Required files:** Your own Midtown Madness audio.ar, core.ar and ui.ar files.
-
-     [**Build instructions**](https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md) · [Project source](https://github.com/0x1F9F1/Open1560)
 
      [↑ Back to directory](#game-index)
 
@@ -2213,7 +2214,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-117. <a name="game-troyedwardsjr-z2rs"></a>**Zelda II: The Adventure of Link · z2rs**
+117. <a name="game-open1560"></a>**Midtown Madness · Open1560**
+
+     <a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/0x1F9F1/Open1560/master/extra/preview.png" width="760" alt="Upstream city driving preview"></a>
+
+     <sub>Upstream city driving preview <a href="https://github.com/0x1F9F1/Open1560">Image source</a></sub>
+
+     Drive and race through city streets in a partial reimplementation of Midtown Madness preview build 1560, retaining assembly for functions not yet rewritten.
+
+     **Platforms:** Windows
+
+     **Run:** Extract the upstream release into the game folder and run Open1560.exe. To build, use VS2022 C++ and premake5 with your game directory to generate the solution.
+
+     **Required files:** Your own Midtown Madness audio.ar, core.ar and ui.ar files.
+
+     [**Build instructions**](https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md) · [Project source](https://github.com/0x1F9F1/Open1560)
+
+     [↑ Back to directory](#game-index)
+
+118. <a name="game-troyedwardsjr-z2rs"></a>**Zelda II: The Adventure of Link · z2rs**
 
      <a href="https://github.com/troyedwardsjr/z2rs/blob/main/README.md"><img src="assets/screenshots/z2rs-import.jpg" width="760" alt="ROM import screen"></a>
 
@@ -2228,24 +2247,6 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own supported US Zelda II .nes ROM, checked by the page.
 
      [**Build instructions**](https://github.com/troyedwardsjr/z2rs/blob/main/README.md) · [Project source](https://github.com/troyedwardsjr/z2rs) · [Browser entry · check file requirements](https://z2rs.com/)
-
-     [↑ Back to directory](#game-index)
-
-118. <a name="game-gt2-pc"></a>**Gran Turismo 2 · PC / Browser**
-
-     <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/main/docs/images/cockpit-0.5.0.png" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md">Image source</a></sub>
-
-     A desktop and browser port of Gran Turismo 2 with Arcade and Simulation modes.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Use the platform build scripts in the README; docs/WEB.md covers the browser build. Select your full BIN at launch.
-
-     **Required files:** Your own complete 2352-byte-sector BIN; browser VR and multiplayer are unavailable.
-
-     [**Build instructions**](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md) · [Project information](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) · [Browser entry · check file requirements](https://ydubr-gt2.surge.sh)
 
      [↑ Back to directory](#game-index)
 
@@ -2627,7 +2628,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-140. <a name="game-code-veronica-ps3-recomp"></a>**Resident Evil Code: Veronica X · PS3 recompilation**
+140. <a name="game-rekhcom"></a>**Kingdom Hearts: Chain of Memories · ReKHCoM**
+
+     <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="https://raw.githubusercontent.com/MatyMeatBoy/ReKHCoM/main/docs/screenshots/battle.png" width="760" alt="Project image supplied by the author"></a>
+
+     <sub>Project image supplied by the author <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md">Image source</a></sub>
+
+     A desktop and browser port of the reconstructed GBA game, combining action combat and card decks.
+
+     **Platforms:** Windows build; Linux, Android and browser editions also available
+
+     **Run:** Follow the README with Python/PyYAML, llvm-mingw, SDL3 and Ninja; generate with configure_pc.py and build with Ninja.
+
+     **Required files:** Your own unpatched US, Japanese or European GBA ROM; language depends on the ROM.
+
+     [**Build instructions**](https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md) · [Project information](https://github.com/MatyMeatBoy/ReKHCoM) · [Browser entry · check file requirements](https://matymeatboy.github.io/ReKHCoM/)
+
+     [↑ Back to directory](#game-index)
+
+141. <a name="game-code-veronica-ps3-recomp"></a>**Resident Evil Code: Veronica X · PS3 recompilation**
 
      <a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md"><img src="https://raw.githubusercontent.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/code-veronica/docs/images/gameplay-claire-red-room.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -2645,7 +2664,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-141. <a name="game-cps2-recomp"></a>**Capcom arcade recompilations · CPS-2 Recomp**
+142. <a name="game-cps2-recomp"></a>**Capcom arcade recompilations · CPS-2 Recomp**
 
      <a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/tmcleroy/cps2recomp/main/docs/screenshots/sfa2/training.png" width="760" alt="Street Fighter Alpha 2 training screenshot supplied by the upstream project"></a>
 
@@ -2663,7 +2682,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-142. <a name="game-smash4pc"></a>**Super Smash Bros. for Wii U · Smash 4 PC**
+143. <a name="game-smash4pc"></a>**Super Smash Bros. for Wii U · Smash 4 PC**
 
      <a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/Smash4PC/main/screenshots/match.jpg" width="760" alt="Upstream training scene on Luigi’s Mansion"></a>
 
@@ -2678,24 +2697,6 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own USA Wii U game folder 0005000010144F00; v304 update recommended, DLC optional. Source builds need the corresponding code/cross_f.rpx files; Pretendo additionally needs your own console files and account.
 
      [**Build instructions**](https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md) · [Project source](https://github.com/josiahg2502-glitch/Smash4PC)
-
-     [↑ Back to directory](#game-index)
-
-143. <a name="game-rekhcom"></a>**Kingdom Hearts: Chain of Memories · ReKHCoM**
-
-     <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="https://raw.githubusercontent.com/MatyMeatBoy/ReKHCoM/main/docs/screenshots/battle.png" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md">Image source</a></sub>
-
-     A desktop and browser port of the reconstructed GBA game, combining action combat and card decks.
-
-     **Platforms:** Windows build; Linux, Android and browser editions also available
-
-     **Run:** Follow the README with Python/PyYAML, llvm-mingw, SDL3 and Ninja; generate with configure_pc.py and build with Ninja.
-
-     **Required files:** Your own unpatched US, Japanese or European GBA ROM; language depends on the ROM.
-
-     [**Build instructions**](https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md) · [Project information](https://github.com/MatyMeatBoy/ReKHCoM) · [Browser entry · check file requirements](https://matymeatboy.github.io/ReKHCoM/)
 
      [↑ Back to directory](#game-index)
 
@@ -2879,7 +2880,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-154. <a name="game-speedbreaker-carbon"></a>**Need for Speed: Carbon · SpeedBreaker Carbon**
+154. <a name="game-baroque-native"></a>**Baroque · Native PC Port**
+
+     <a href="https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source"><img src="assets/screenshots/baroque-decomp.jpg" width="760" alt="In-game dialogue screenshot from the project author"></a>
+
+     <sub>In-game dialogue screenshot from the project author <a href="https://github.com/Arch61s/Baroque-Decomp/blob/90b10e6793f5861fc8eb8cb77cb25bef894a601c/docs/media/npc-talk.jpg">Image source</a></sub>
+
+     Explore the shifting Neuro Tower, face its monsters, and piece together its mysteries. This port brings the PS2 edition to Windows with widescreen support.
+
+     **Platforms:** Windows 10/11 (64-bit)
+
+     **Run:** Unzip the Windows release, put your ISO next to Baroque.exe, and start the program to import the game data. For a source build, follow the guide using Visual Studio 2022, CMake, and FFmpeg 7.x.
+
+     **Required files:** Your own PS2 Baroque USA disc ISO (SLUS-21714). For Japanese voices, also supply a Japanese disc ISO (SLPM-66747).
+
+     [**Build instructions**](https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source) · [Project source](https://github.com/Arch61s/Baroque-Decomp) · [Windows release](https://github.com/Arch61s/Baroque-Decomp/releases/tag/v0.3.3)
+
+     [↑ Back to directory](#game-index)
+
+155. <a name="game-speedbreaker-carbon"></a>**Need for Speed: Carbon · SpeedBreaker Carbon**
 
      <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="https://raw.githubusercontent.com/SpeedBreakerProject/speedbreaker-carbon/main/assets/screenshots/speedbreaker-carbon-20-16x10-canyon-duel.jpg" width="760" alt="Author’s Mac Canyon Duel screenshot; the upstream image has a blurred licence plate"></a>
 
@@ -2897,7 +2916,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-155. <a name="game-legaia"></a>**Legend of Legaia**
+156. <a name="game-legaia"></a>**Legend of Legaia**
 
      <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="https://raw.githubusercontent.com/AndrewAltimit/legend-of-legaia-re/main/site/assets/hero-montage.webp" width="760" alt="Project image supplied by the author"></a>
 
@@ -2912,24 +2931,6 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own supported US Legend of Legaia SCUS-94254 BIN.
 
      [**Build instructions**](https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md) · [Project information](https://github.com/AndrewAltimit/legend-of-legaia-re) · [Browser entry · check file requirements](https://andrewaltimit.github.io/legend-of-legaia-re/play.html)
-
-     [↑ Back to directory](#game-index)
-
-156. <a name="game-th095"></a>**Touhou 9.5: Shoot the Bullet**
-
-     <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th095/main/resources/title-screen.jpg" width="760" alt="Upstream title screen"></a>
-
-     <sub>Upstream title screen <a href="https://github.com/N0zoM1z0/th095">Image source</a></sub>
-
-     Dodge bullet patterns while looking for the right moment to take a photograph. The project reconstructs the original Windows program and publishes runtime evidence.
-
-     **Platforms:** Windows 32-bit
-
-     **Run:** Prepare TH095 v1.02a files and the VC7.1 toolchain, follow the whole-program compile/link steps and run the resulting EXE.
-
-     **Required files:** Your own TH095 1.02a executable and game data, with the upstream build setup.
-
-     [**Build instructions**](https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md) · [Project source](https://github.com/N0zoM1z0/th095)
 
      [↑ Back to directory](#game-index)
 
@@ -2951,7 +2952,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-158. <a name="game-tmb-bozos"></a>**Twisted Metal: Black · The Bozos**
+158. <a name="game-th095"></a>**Touhou 9.5: Shoot the Bullet**
+
+     <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th095/main/resources/title-screen.jpg" width="760" alt="Upstream title screen"></a>
+
+     <sub>Upstream title screen <a href="https://github.com/N0zoM1z0/th095">Image source</a></sub>
+
+     Dodge bullet patterns while looking for the right moment to take a photograph. The project reconstructs the original Windows program and publishes runtime evidence.
+
+     **Platforms:** Windows 32-bit
+
+     **Run:** Prepare TH095 v1.02a files and the VC7.1 toolchain, follow the whole-program compile/link steps and run the resulting EXE.
+
+     **Required files:** Your own TH095 1.02a executable and game data, with the upstream build setup.
+
+     [**Build instructions**](https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md) · [Project source](https://github.com/N0zoM1z0/th095)
+
+     [↑ Back to directory](#game-index)
+
+159. <a name="game-tmb-bozos"></a>**Twisted Metal: Black · The Bozos**
 
      <a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/screenshots/tmb-bozos.jpg" width="760" alt="Junkyard match screenshot from the upstream port"></a>
 
@@ -2969,7 +2988,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-159. <a name="game-timesplitters2-native"></a>**TimeSplitters 2 · Native PC Port**
+160. <a name="game-timesplitters2-native"></a>**TimeSplitters 2 · Native PC Port**
 
      <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/screenshots/timesplitters2-native.jpg" width="760" alt="Upstream screenshot of the Siberia level"></a>
 
@@ -2987,7 +3006,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-160. <a name="game-segasonic-native"></a>**SegaSonic The Hedgehog · native port**
+161. <a name="game-segasonic-native"></a>**SegaSonic The Hedgehog · native port**
 
      <a href="https://github.com/cheviman/segasonic-port/blob/main/README.md"><img src="https://raw.githubusercontent.com/cheviman/segasonic-port/main/docs/screenshots/volcanic_vault.png" width="760" alt="Gameplay image supplied by the upstream project"></a>
 
@@ -3005,7 +3024,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-161. <a name="game-xmen2-pc"></a>**X-Men 2: Clone Wars · XMen2 PC**
+162. <a name="game-xmen2-pc"></a>**X-Men 2: Clone Wars · XMen2 PC**
 
      <a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/crabsmack/xmen2-pc/main/docs/media/magneto.png" width="760" alt="Upstream gameplay screenshot featuring Magneto"></a>
 
@@ -3023,7 +3042,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-162. <a name="game-glassline"></a>**Mirror’s Edge for iPad · Glassline**
+163. <a name="game-glassline"></a>**Mirror’s Edge for iPad · Glassline**
 
      <a href="https://github.com/MoonCellar-Team/Glassline/blob/main/README.md"><img src="https://raw.githubusercontent.com/MoonCellar-Team/Glassline/main/docs/screenshots/rooftop-jump.jpg" width="760" alt="Upstream rooftop jump screenshot"></a>
 
@@ -3041,7 +3060,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-163. <a name="game-precursor"></a>**Jak and Daxter trilogy · Precursor**
+164. <a name="game-precursor"></a>**Jak and Daxter trilogy · Precursor**
 
      <a href="https://github.com/thebardockgames/Precursor/blob/master/README.md"><img src="https://raw.githubusercontent.com/thebardockgames/Precursor/master/docs/img/precursor/estante-horizontal.jpg" width="760" alt="Upstream game launcher screenshot"></a>
 
@@ -3059,7 +3078,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-164. <a name="game-grandia3-pc"></a>**Grandia III · PC recompilation**
+165. <a name="game-grandia3-pc"></a>**Grandia III · PC recompilation**
 
      <a href="https://github.com/GranasSabre/Grandia3-PC/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVjyGNBWgAAYi7L?format=jpg&amp;name=small" width="760" alt="Game preview supplied by the discovery post"></a>
 
@@ -3077,7 +3096,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-165. <a name="game-openkingdoms"></a>**Total Annihilation: Kingdoms · OpenKingdoms**
+166. <a name="game-openkingdoms"></a>**Total Annihilation: Kingdoms · OpenKingdoms**
 
      <a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenKingdoms/OpenKingdoms/main/docs/img/fortress-classic.jpg" width="760" alt="Project image supplied by the author"></a>
 
@@ -3095,7 +3114,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-166. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows recompilation**
+167. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows recompilation**
 
      <a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md"><img src="https://raw.githubusercontent.com/anishchandra24/NHL2K8-Recompiled/main/docs/screenshots/03-in-game.png" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -3113,7 +3132,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-167. <a name="game-project-stonehenge"></a>**Ace Combat 04 · ProjectStonehenge**
+168. <a name="game-project-stonehenge"></a>**Ace Combat 04 · ProjectStonehenge**
 
      <a href="https://github.com/Onaga00/ProjectStonehenge/blob/main/README.md"><img src="https://raw.githubusercontent.com/Onaga00/ProjectStonehenge/main/docs/images/screenshot.png" width="760" alt="Upstream air-combat screenshot"></a>
 
@@ -3131,7 +3150,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-168. <a name="game-openciv2"></a>**Civilization II Multiplayer Gold · OpenCiv2**
+169. <a name="game-openciv2"></a>**Civilization II Multiplayer Gold · OpenCiv2**
 
      <a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="https://raw.githubusercontent.com/richardpenman/civ2/main/docs/screenshots/city.png" width="760" alt="Upstream city management screenshot"></a>
 
@@ -3149,7 +3168,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-169. <a name="game-igi-re"></a>**Project I.G.I. · IGI-RE**
+170. <a name="game-igi-re"></a>**Project I.G.I. · IGI-RE**
 
      <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="https://raw.githubusercontent.com/slickdaddyy/IGI-RE/main/docs/media/igi.jpg" width="760" alt="Game preview supplied by the upstream README"></a>
 
@@ -3167,7 +3186,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-170. <a name="game-dreams-recomp"></a>**Dreams to Reality · Recompiled**
+171. <a name="game-dreams-recomp"></a>**Dreams to Reality · Recompiled**
 
      <a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="https://raw.githubusercontent.com/jlagedo/dreams-to-reality-re/main/docs/demo.jpg" width="760" alt="First-level screenshot from the author’s recompilation"></a>
 
@@ -3185,7 +3204,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-171. <a name="game-rush2049"></a>**San Francisco Rush 2049 · Recompiled**
+172. <a name="game-rush2049"></a>**San Francisco Rush 2049 · Recompiled**
 
      <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/screenshots/rush2049-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3203,7 +3222,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-172. <a name="game-kirby-air-ride"></a>**Kirby Air Ride · Recompiled**
+173. <a name="game-kirby-air-ride"></a>**Kirby Air Ride · Recompiled**
 
      <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/sonsegajp/Kirby-Air-Ride-Recompiled/master/docs/images/16x9_city1.jpg" width="760" alt="Upstream 16:9 City Trial gameplay screenshot"></a>
 
@@ -3221,7 +3240,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-173. <a name="game-muppet-racemania"></a>**Muppet RaceMania · Recompiled**
+174. <a name="game-muppet-racemania"></a>**Muppet RaceMania · Recompiled**
 
      <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/TekRantGaming/muppet-racemania-recompiled/main/docs/images/race-1.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -3239,7 +3258,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-174. <a name="game-strikers-charged-vita"></a>**Mario Strikers Charged · PS Vita**
+175. <a name="game-strikers-charged-vita"></a>**Mario Strikers Charged · PS Vita**
 
      <a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/CBOC-Vita-Lab/strikers-charged-vita/main/store/screenshots/gameplay-vita.png" width="760" alt="Upstream PS Vita match screenshot"></a>
 
@@ -3257,7 +3276,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-175. <a name="game-stunt-race-fx-mabec"></a>**Stunt Race FX · Mabec enhanced port**
+176. <a name="game-stunt-race-fx-mabec"></a>**Stunt Race FX · Mabec enhanced port**
 
      <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="https://raw.githubusercontent.com/Mabec-games/Stunt-Race-FX-DECOMP/main/docs/media/smooth-1.gif" width="760" alt="Racing animation supplied by the author’s README"></a>
 
@@ -3275,7 +3294,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-176. <a name="game-mc3-web"></a>**Midnight Club 3: DUB Edition Remix · mc3-web**
+177. <a name="game-mc3-web"></a>**Midnight Club 3: DUB Edition Remix · mc3-web**
 
      <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/screenshots/mc3-web.jpg" width="760" alt="Game image shared in The Gaming Emporium post"></a>
 
@@ -3293,7 +3312,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-177. <a name="game-ultima6"></a>**Ultima VI — Amiga port**
+178. <a name="game-ultima6"></a>**Ultima VI — Amiga port**
 
      <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/screenshots/ultima6-setup.jpg" width="760" alt="Setup screen"></a>
 
@@ -3311,7 +3330,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-178. <a name="game-gunzrs"></a>**GunZ: The Duel · GunZRs**
+179. <a name="game-gunzrs"></a>**GunZ: The Duel · GunZRs**
 
      <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenRsG/GunZRs/main/docs/media/menu.jpg" width="760" alt="Project image supplied by the author"></a>
 
@@ -3329,7 +3348,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-179. <a name="game-alice-web"></a>**American McGee’s Alice · Alice Web**
+180. <a name="game-alice-web"></a>**American McGee’s Alice · Alice Web**
 
      <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="https://raw.githubusercontent.com/looking-glass-project/LookingGlass/main/docs/media/gameplay/story-poster.jpg" width="760" alt="Recorded-footage poster from the upstream Looking Glass engine"></a>
 
@@ -3347,7 +3366,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-180. <a name="game-conker-web"></a>**Conker&#x27;s Bad Fur Day · n64hub web fork**
+181. <a name="game-conker-web"></a>**Conker&#x27;s Bad Fur Day · n64hub web fork**
 
      <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/screenshots/conker-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3365,7 +3384,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-181. <a name="game-diablo2-rust-wasm"></a>**Diablo II · Rust/WASM prototype**
+182. <a name="game-diablo2-rust-wasm"></a>**Diablo II · Rust/WASM prototype**
 
      <a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="https://raw.githubusercontent.com/shpaw415/diablo2-wasm/master/docs/game-e2e.png" width="760" alt="Upstream prototype screenshot"></a>
 
@@ -3383,7 +3402,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-182. <a name="game-dark-colony"></a>**Open Dark Colony**
+183. <a name="game-dark-colony"></a>**Open Dark Colony**
 
      <a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/screenshots/dark-colony-import.jpg" width="760" alt="File import screen"></a>
 
@@ -3401,7 +3420,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-183. <a name="game-web-generalsx"></a>**GeneralsX Web · Zero Hour**
+184. <a name="game-web-generalsx"></a>**GeneralsX Web · Zero Hour**
 
      <a href="https://github.com/origami-ltd/wasm-generals"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-generals-zero-hour.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
 
@@ -3419,7 +3438,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-184. <a name="game-wow-shadowfang-slice"></a>**WoW: Shadowfang Keep · Standalone slice**
+185. <a name="game-wow-shadowfang-slice"></a>**WoW: Shadowfang Keep · Standalone slice**
 
      <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="https://raw.githubusercontent.com/wubing733-prog/wow-mobile-ios/main/docs/screenshot.png" width="760" alt="Author-supplied screenshot of the single-scene demo"></a>
 
@@ -3435,7 +3454,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-185. <a name="game-banjo-web"></a>**Banjo-Kazooie · n64hub web fork**
+186. <a name="game-banjo-web"></a>**Banjo-Kazooie · n64hub web fork**
 
      <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/banjo-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3453,7 +3472,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-186. <a name="game-zelda-web"></a>**The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork**
+187. <a name="game-zelda-web"></a>**The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork**
 
      <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/zelda-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3471,7 +3490,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-187. <a name="game-dk64-web"></a>**Donkey Kong 64 · n64hub web fork**
+188. <a name="game-dk64-web"></a>**Donkey Kong 64 · n64hub web fork**
 
      <a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/dk64-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3489,7 +3508,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-188. <a name="game-chessmaster-web"></a>**Chessmaster 9000 · Chessmaster-Web**
+189. <a name="game-chessmaster-web"></a>**Chessmaster 9000 · Chessmaster-Web**
 
      <a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVS6GTsbcAAzxDm?format=jpg&amp;name=small" width="760" alt="Project preview from the author’s post"></a>
 
@@ -3507,7 +3526,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-189. <a name="game-dicing-knight"></a>**Dicing Knight. · Native recompilation**
+190. <a name="game-dicing-knight"></a>**Dicing Knight. · Native recompilation**
 
      <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/aoxzh/dicing-knight-static-recomp/main/docs/screenshots/tower-interior.png" width="760" alt="Tower-interior screenshot from the author’s native Windows build"></a>
 

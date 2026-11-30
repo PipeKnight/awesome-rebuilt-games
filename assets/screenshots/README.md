@@ -15,6 +15,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [atb-zuma-menu.jpg](atb-zuma-menu.jpg) | [原页面 / Original page](https://atbfun.github.io/zuma/) | 当前在线页面的启动界面 / Start screen of the current browser edition |
 | [bananabread-entry.jpg](bananabread-entry.jpg) | [原页面 / Original page](https://kripken.github.io/BananaBread/cube2/bb.html) | 页面自动加载出的3D场景 / 3D scene automatically loaded by the page |
 | [banjo-web-entry.jpg](banjo-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/banjo-kazooie/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
+| [baroque-decomp.jpg](baroque-decomp.jpg) | [原页面 / Original page](https://github.com/Arch61s/Baroque-Decomp/blob/90b10e6793f5861fc8eb8cb77cb25bef894a601c/docs/media/npc-talk.jpg) | 项目作者发布的游戏内对话截图 / In-game dialogue screenshot from the project author |
 | [battlecity-entry.jpg](battlecity-entry.jpg) | [原页面 / Original page](https://battle-city.berrry.app) | 标题菜单 / Title menu |
 | [browsing-isaac-entry.jpg](browsing-isaac-entry.jpg) | [原页面 / Original page](https://tboi.online) | 当前页面的开场画面 / Opening sequence displayed by the current page |
 | [conker-web-entry.jpg](conker-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/conker/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
