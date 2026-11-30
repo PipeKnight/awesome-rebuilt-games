@@ -18,6 +18,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [baroque-decomp.jpg](baroque-decomp.jpg) | [原页面 / Original page](https://github.com/Arch61s/Baroque-Decomp/blob/90b10e6793f5861fc8eb8cb77cb25bef894a601c/docs/media/npc-talk.jpg) | 项目作者发布的游戏内对话截图 / In-game dialogue screenshot from the project author |
 | [battlecity-entry.jpg](battlecity-entry.jpg) | [原页面 / Original page](https://battle-city.berrry.app) | 标题菜单 / Title menu |
 | [browsing-isaac-entry.jpg](browsing-isaac-entry.jpg) | [原页面 / Original page](https://tboi.online) | 当前页面的开场画面 / Opening sequence displayed by the current page |
+| [condemned2-launcher.png](condemned2-launcher.png) | [原页面 / Original page](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/images/launcher.png) | 项目作者发布的早期启动器截图 / Early launcher screenshot from the project author |
 | [conker-web-entry.jpg](conker-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/conker/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [cuttherope-dx-entry.jpg](cuttherope-dx-entry.jpg) | [原页面 / Original page](https://yell0wsuit.github.io/cuttherope-dx/) | 网页版启动页 / Web edition launch screen |
 | [dark-colony-import.jpg](dark-colony-import.jpg) | [原页面 / Original page](https://edulazaro.github.io/open-dark-colony/) | 文件导入页 / File import screen |
