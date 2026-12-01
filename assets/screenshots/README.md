@@ -49,6 +49,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [ultima6-setup.jpg](ultima6-setup.jpg) | [原页面 / Original page](https://ultima6.2lab.ai/) | 设置入口 / Setup screen |
 | [ultratears.png](ultratears.png) | [原页面 / Original page](https://github.com/kuraeow/ultratears/blob/main/README.md) | 上游 README 的 UltraTears 标题图 / UltraTears title artwork from the upstream README |
 | [untangle-entry.jpg](untangle-entry.jpg) | [原页面 / Original page](https://az9713.github.io/untangle-rebuild/rebuild/index.html) | 棋盘画面 / Puzzle board |
+| [wasteland-recomp.png](wasteland-recomp.png) | [原页面 / Original page](https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/docs/images/gameplay_4k.png) | 项目作者发布的游戏内滑板画面 / Skateboarding screenshot from the project author |
 | [weltendaemmerung-entry.jpg](weltendaemmerung-entry.jpg) | [原页面 / Original page](https://s-macke.github.io/weltendaemmerung/) | 当前标题页 / Current title screen |
 | [wipeout-entry.jpg](wipeout-entry.jpg) | [原页面 / Original page](https://phoboslab.org/wipegame/) | 网页版本选择页 / Browser edition selection page |
 | [wwasm-entry.jpg](wwasm-entry.jpg) | [原页面 / Original page](https://wwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |

@@ -6,7 +6,7 @@
 
 [游戏资源获取](RESOURCES.md) · [贡献项目](CONTRIBUTING.md)
 
-191 个展示项目 · 89 个浏览器入口。
+192 个展示项目 · 89 个浏览器入口。
 
 可直接体验的项目与需要自行构建的项目分别展示。构建条目写明平台、构建入口和原版文件要求；自行构建仍可能需要ROM或游戏数据。
 
@@ -16,12 +16,11 @@
 
 今日新增单列，其余按正文分类排列；点击游戏名称跳转到下方详情。
 
-### 今日更新（2026-11-30）
+### 今日更新（2026-12-02）
 
 | 游戏 | 运行方式 | 玩法说明 |
 | --- | --- | --- |
-| [Baroque · 原生 PC 移植](#game-baroque-native) | 自行构建 | 角色扮演 |
-| [Condemned 2: Bloodshot · Bloodier Edition](#game-condemned2-bloodier) | 自行构建 | 动作与冒险 |
+| [托尼·霍克：美国荒野 · Wasteland Recomp](#game-wasteland-recomp) | 自行构建 | 体育 |
 
 ### 在线运行
 
@@ -185,6 +184,7 @@
 | [杀戮地带3 · Project Helghast 早期移植](#game-killzone3-helghast) | 自行构建 | 射击与弹幕 |
 | [特技赛车 · Stunts HD](#game-stunts-hd) | 自行构建 / 在线 | 赛车与驾驶 |
 | [一级方程式冠军版 · F1 CE Recomp](#game-f1-ce-recomp) | 自行构建 | 赛车与驾驶 |
+| [Baroque · 原生 PC 移植](#game-baroque-native) | 自行构建 | 角色扮演 |
 | [极品飞车：卡本峡谷 · SpeedBreaker Carbon](#game-speedbreaker-carbon) | 自行构建 | 赛车与驾驶 |
 | [乐雅传说 · Legend of Legaia](#game-legaia) | 自行构建 / 在线 | 角色扮演 |
 | [命令与征服：将军绝命时刻 · NewShoes](#game-newshoes) | 自行构建 / 在线 | 策略与塔防 |
@@ -197,6 +197,7 @@
 | [杰克与达斯特三部曲 · Precursor](#game-precursor) | 自行构建 | 平台跳跃 |
 | [格兰蒂亚3 · PC重编译](#game-grandia3-pc) | 自行构建 | 角色扮演 |
 | [横扫千军：王国 · OpenKingdoms](#game-openkingdoms) | 自行构建 / 在线 | 策略与塔防 |
+| [Condemned 2: Bloodshot · Bloodier Edition](#game-condemned2-bloodier) | 自行构建 | 动作与冒险 |
 | [NHL 2K8 · Windows重编译](#game-nhl2k8) | 自行构建 | 体育 |
 | [皇牌空战04 · ProjectStonehenge](#game-project-stonehenge) | 自行构建 | 射击与弹幕 |
 | [文明2多人黄金版 · OpenCiv2](#game-openciv2) | 自行构建 | 策略与塔防 |
@@ -3169,7 +3170,25 @@
 
      [↑ 返回目录](#game-index)
 
-170. <a name="game-openciv2"></a>**文明2多人黄金版 · OpenCiv2**
+170. <a name="game-wasteland-recomp"></a>**托尼·霍克：美国荒野 · Wasteland Recomp**
+
+     <a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide"><img src="assets/screenshots/wasteland-recomp.png" width="760" alt="项目作者发布的游戏内滑板画面"></a>
+
+     <sub>项目作者发布的游戏内滑板画面 <a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/docs/images/gameplay_4k.png">图片来源</a></sub>
+
+     在洛杉矶街区滑行、串联技巧并完成挑战。这一移植将 Xbox 360 版滑板游戏重编译到原生 Linux。
+
+     **平台：** Linux x86-64，需支持 Vulkan 1.2 或更新版本的显卡
+
+     **运行：** 按指南安装 Python 3、CMake、Ninja、Clang 和发行版开发依赖。克隆项目后运行 install_and_play.sh，选定光盘镜像并完成本地构建。
+
+     **所需文件：** 自备欧美版 Xbox 360 光盘 ISO 或 XISO（Title ID 415607D4），其中 default.xex 需通过项目校验。
+
+     [**构建说明**](https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide) · [项目源码](https://github.com/yishirou-01/wasteland-recomp)
+
+     [↑ 返回目录](#game-index)
+
+171. <a name="game-openciv2"></a>**文明2多人黄金版 · OpenCiv2**
 
      <a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="https://raw.githubusercontent.com/richardpenman/civ2/main/docs/screenshots/city.png" width="760" alt="上游城市管理画面截图"></a>
 
@@ -3187,7 +3206,7 @@
 
      [↑ 返回目录](#game-index)
 
-171. <a name="game-igi-re"></a>**秘密潜入 · IGI-RE**
+172. <a name="game-igi-re"></a>**秘密潜入 · IGI-RE**
 
      <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="https://raw.githubusercontent.com/slickdaddyy/IGI-RE/main/docs/media/igi.jpg" width="760" alt="上游README提供的游戏预览"></a>
 
@@ -3205,7 +3224,7 @@
 
      [↑ 返回目录](#game-index)
 
-172. <a name="game-dreams-recomp"></a>**梦境成真 · Dreams to Reality Recompiled**
+173. <a name="game-dreams-recomp"></a>**梦境成真 · Dreams to Reality Recompiled**
 
      <a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="https://raw.githubusercontent.com/jlagedo/dreams-to-reality-re/main/docs/demo.jpg" width="760" alt="作者重编译版第一关游戏画面"></a>
 
@@ -3223,7 +3242,7 @@
 
      [↑ 返回目录](#game-index)
 
-173. <a name="game-rush2049"></a>**旧金山狂飙2049 · Rush 2049 Recompiled**
+174. <a name="game-rush2049"></a>**旧金山狂飙2049 · Rush 2049 Recompiled**
 
      <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/screenshots/rush2049-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3241,7 +3260,7 @@
 
      [↑ 返回目录](#game-index)
 
-174. <a name="game-kirby-air-ride"></a>**星之卡比：飞天赛车 · 重编译**
+175. <a name="game-kirby-air-ride"></a>**星之卡比：飞天赛车 · 重编译**
 
      <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/sonsegajp/Kirby-Air-Ride-Recompiled/master/docs/images/16x9_city1.jpg" width="760" alt="上游项目提供的16:9 City Trial游戏画面"></a>
 
@@ -3259,7 +3278,7 @@
 
      [↑ 返回目录](#game-index)
 
-175. <a name="game-muppet-racemania"></a>**布偶赛车 · Muppet RaceMania Recompiled**
+176. <a name="game-muppet-racemania"></a>**布偶赛车 · Muppet RaceMania Recompiled**
 
      <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/TekRantGaming/muppet-racemania-recompiled/main/docs/images/race-1.jpg" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -3277,7 +3296,7 @@
 
      [↑ 返回目录](#game-index)
 
-176. <a name="game-strikers-charged-vita"></a>**马力欧激战前锋 Charged · PS Vita**
+177. <a name="game-strikers-charged-vita"></a>**马力欧激战前锋 Charged · PS Vita**
 
      <a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/CBOC-Vita-Lab/strikers-charged-vita/main/store/screenshots/gameplay-vita.png" width="760" alt="上游PS Vita比赛截图"></a>
 
@@ -3295,7 +3314,7 @@
 
      [↑ 返回目录](#game-index)
 
-177. <a name="game-stunt-race-fx-mabec"></a>**特技赛车FX · Mabec增强移植**
+178. <a name="game-stunt-race-fx-mabec"></a>**特技赛车FX · Mabec增强移植**
 
      <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="https://raw.githubusercontent.com/Mabec-games/Stunt-Race-FX-DECOMP/main/docs/media/smooth-1.gif" width="760" alt="作者README提供的竞速动图"></a>
 
@@ -3313,7 +3332,7 @@
 
      [↑ 返回目录](#game-index)
 
-178. <a name="game-mc3-web"></a>**午夜俱乐部3：DUB版Remix · mc3-web**
+179. <a name="game-mc3-web"></a>**午夜俱乐部3：DUB版Remix · mc3-web**
 
      <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/screenshots/mc3-web.jpg" width="760" alt="The Gaming Emporium 原帖中的游戏配图"></a>
 
@@ -3331,7 +3350,7 @@
 
      [↑ 返回目录](#game-index)
 
-179. <a name="game-ultima6"></a>**Ultima VI：Amiga 版移植**
+180. <a name="game-ultima6"></a>**Ultima VI：Amiga 版移植**
 
      <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/screenshots/ultima6-setup.jpg" width="760" alt="设置入口"></a>
 
@@ -3349,7 +3368,7 @@
 
      [↑ 返回目录](#game-index)
 
-180. <a name="game-gunzrs"></a>**GunZ：The Duel · GunZRs**
+181. <a name="game-gunzrs"></a>**GunZ：The Duel · GunZRs**
 
      <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenRsG/GunZRs/main/docs/media/menu.jpg" width="760" alt="作者提供的项目画面"></a>
 
@@ -3367,7 +3386,7 @@
 
      [↑ 返回目录](#game-index)
 
-181. <a name="game-alice-web"></a>**爱丽丝梦游魔境2000 · Alice Web**
+182. <a name="game-alice-web"></a>**爱丽丝梦游魔境2000 · Alice Web**
 
      <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="https://raw.githubusercontent.com/looking-glass-project/LookingGlass/main/docs/media/gameplay/story-poster.jpg" width="760" alt="上游Looking Glass引擎的实录封面"></a>
 
@@ -3385,7 +3404,7 @@
 
      [↑ 返回目录](#game-index)
 
-182. <a name="game-conker-web"></a>**松鼠库克：倒霉的一天 · n64hub网页版**
+183. <a name="game-conker-web"></a>**松鼠库克：倒霉的一天 · n64hub网页版**
 
      <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/screenshots/conker-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3403,7 +3422,7 @@
 
      [↑ 返回目录](#game-index)
 
-183. <a name="game-diablo2-rust-wasm"></a>**暗黑破坏神2 · Rust/WASM原型**
+184. <a name="game-diablo2-rust-wasm"></a>**暗黑破坏神2 · Rust/WASM原型**
 
      <a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="https://raw.githubusercontent.com/shpaw415/diablo2-wasm/master/docs/game-e2e.png" width="760" alt="上游原型截图"></a>
 
@@ -3421,7 +3440,7 @@
 
      [↑ 返回目录](#game-index)
 
-184. <a name="game-dark-colony"></a>**Open Dark Colony**
+185. <a name="game-dark-colony"></a>**Open Dark Colony**
 
      <a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/screenshots/dark-colony-import.jpg" width="760" alt="文件导入页"></a>
 
@@ -3439,7 +3458,7 @@
 
      [↑ 返回目录](#game-index)
 
-185. <a name="game-web-generalsx"></a>**命令与征服：将军绝命时刻 · GeneralsX Web**
+186. <a name="game-web-generalsx"></a>**命令与征服：将军绝命时刻 · GeneralsX Web**
 
      <a href="https://github.com/origami-ltd/wasm-generals"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-generals-zero-hour.jpg" width="760" alt="上游提供的在线入口预览"></a>
 
@@ -3457,7 +3476,7 @@
 
      [↑ 返回目录](#game-index)
 
-186. <a name="game-wow-shadowfang-slice"></a>**魔兽世界：影牙城堡 · 单机演示**
+187. <a name="game-wow-shadowfang-slice"></a>**魔兽世界：影牙城堡 · 单机演示**
 
      <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="https://raw.githubusercontent.com/wubing733-prog/wow-mobile-ios/main/docs/screenshot.png" width="760" alt="作者提供的单场景演示截图"></a>
 
@@ -3473,7 +3492,7 @@
 
      [↑ 返回目录](#game-index)
 
-187. <a name="game-banjo-web"></a>**班卓熊大冒险 · n64hub网页版**
+188. <a name="game-banjo-web"></a>**班卓熊大冒险 · n64hub网页版**
 
      <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/banjo-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3491,7 +3510,7 @@
 
      [↑ 返回目录](#game-index)
 
-188. <a name="game-zelda-web"></a>**塞尔达传说：姆吉拉的假面 · n64hub网页版**
+189. <a name="game-zelda-web"></a>**塞尔达传说：姆吉拉的假面 · n64hub网页版**
 
      <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/zelda-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3509,7 +3528,7 @@
 
      [↑ 返回目录](#game-index)
 
-189. <a name="game-dk64-web"></a>**大金刚64 · n64hub网页版**
+190. <a name="game-dk64-web"></a>**大金刚64 · n64hub网页版**
 
      <a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/dk64-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3527,7 +3546,7 @@
 
      [↑ 返回目录](#game-index)
 
-190. <a name="game-chessmaster-web"></a>**国际象棋大师9000 · Chessmaster-Web**
+191. <a name="game-chessmaster-web"></a>**国际象棋大师9000 · Chessmaster-Web**
 
      <a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVS6GTsbcAAzxDm?format=jpg&amp;name=small" width="760" alt="作者原帖项目预览"></a>
 
@@ -3545,7 +3564,7 @@
 
      [↑ 返回目录](#game-index)
 
-191. <a name="game-dicing-knight"></a>**骰子骑士 · Dicing Knight原生重编译**
+192. <a name="game-dicing-knight"></a>**骰子骑士 · Dicing Knight原生重编译**
 
      <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/aoxzh/dicing-knight-static-recomp/main/docs/screenshots/tower-interior.png" width="760" alt="作者Windows原生构建的塔内画面"></a>
 
