@@ -15,8 +15,10 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [atb-zuma-menu.jpg](atb-zuma-menu.jpg) | [原页面 / Original page](https://atbfun.github.io/zuma/) | 当前在线页面的启动界面 / Start screen of the current browser edition |
 | [bananabread-entry.jpg](bananabread-entry.jpg) | [原页面 / Original page](https://kripken.github.io/BananaBread/cube2/bb.html) | 页面自动加载出的3D场景 / 3D scene automatically loaded by the page |
 | [banjo-web-entry.jpg](banjo-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/banjo-kazooie/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
+| [baroque-decomp.jpg](baroque-decomp.jpg) | [原页面 / Original page](https://github.com/Arch61s/Baroque-Decomp/blob/90b10e6793f5861fc8eb8cb77cb25bef894a601c/docs/media/npc-talk.jpg) | 项目作者发布的游戏内对话截图 / In-game dialogue screenshot from the project author |
 | [battlecity-entry.jpg](battlecity-entry.jpg) | [原页面 / Original page](https://battle-city.berrry.app) | 标题菜单 / Title menu |
 | [browsing-isaac-entry.jpg](browsing-isaac-entry.jpg) | [原页面 / Original page](https://tboi.online) | 当前页面的开场画面 / Opening sequence displayed by the current page |
+| [condemned2-launcher.png](condemned2-launcher.png) | [原页面 / Original page](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/images/launcher.png) | 项目作者发布的早期启动器截图 / Early launcher screenshot from the project author |
 | [conker-web-entry.jpg](conker-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/conker/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [cuttherope-dx-entry.jpg](cuttherope-dx-entry.jpg) | [原页面 / Original page](https://yell0wsuit.github.io/cuttherope-dx/) | 网页版启动页 / Web edition launch screen |
 | [dark-colony-import.jpg](dark-colony-import.jpg) | [原页面 / Original page](https://edulazaro.github.io/open-dark-colony/) | 文件导入页 / File import screen |
@@ -33,6 +35,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [newshoes-entry.jpg](newshoes-entry.jpg) | [原页面 / Original page](https://newshoes.gg) | 当前游戏文件导入启动器 / Current game-data import launcher |
 | [openra-official-preview.jpg](openra-official-preview.jpg) | [原页面 / Original page](https://www.openra.net/) | 官网游戏预览 / Official-site game preview |
 | [panzer-marshal-entry.jpg](panzer-marshal-entry.jpg) | [原页面 / Original page](https://panzermarshal.com/) | 游戏主菜单 / Game main menu |
+| [phantom-hourglass-recomp.jpg](phantom-hourglass-recomp.jpg) | [原页面 / Original page](https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/docs/images/pc-16x9-gpu.jpg) | 项目作者发布的神殿实机画面 / Temple gameplay screenshot from the project author |
 | [pyrrhus.png](pyrrhus.png) | [原页面 / Original page](https://github.com/undecuple/project-pyrrhus/blob/main/docs/SCREENSHOTS.md) | 上游在 Proton 下运行首关科林斯河的画面 / Upstream screenshot of the first level, Corinth River, under Proton |
 | [qwasm-entry.jpg](qwasm-entry.jpg) | [原页面 / Original page](https://qwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
 | [qwasm2-entry.jpg](qwasm2-entry.jpg) | [原页面 / Original page](https://qwasm2.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
@@ -47,6 +50,8 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [ultima6-setup.jpg](ultima6-setup.jpg) | [原页面 / Original page](https://ultima6.2lab.ai/) | 设置入口 / Setup screen |
 | [ultratears.png](ultratears.png) | [原页面 / Original page](https://github.com/kuraeow/ultratears/blob/main/README.md) | 上游 README 的 UltraTears 标题图 / UltraTears title artwork from the upstream README |
 | [untangle-entry.jpg](untangle-entry.jpg) | [原页面 / Original page](https://az9713.github.io/untangle-rebuild/rebuild/index.html) | 棋盘画面 / Puzzle board |
+| [virtua-cop-2-web.jpg](virtua-cop-2-web.jpg) | [原页面 / Original page](https://awkto.github.io/virtua-cop-2-decomp/) | 当前浏览器文件导入页截图 / Screenshot of the current browser file import page |
+| [wasteland-recomp.png](wasteland-recomp.png) | [原页面 / Original page](https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/docs/images/gameplay_4k.png) | 项目作者发布的游戏内滑板画面 / Skateboarding screenshot from the project author |
 | [weltendaemmerung-entry.jpg](weltendaemmerung-entry.jpg) | [原页面 / Original page](https://s-macke.github.io/weltendaemmerung/) | 当前标题页 / Current title screen |
 | [wipeout-entry.jpg](wipeout-entry.jpg) | [原页面 / Original page](https://phoboslab.org/wipegame/) | 网页版本选择页 / Browser edition selection page |
 | [wwasm-entry.jpg](wwasm-entry.jpg) | [原页面 / Original page](https://wwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
