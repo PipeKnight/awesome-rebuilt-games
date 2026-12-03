@@ -22,6 +22,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [conker-web-entry.jpg](conker-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/conker/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [cuttherope-dx-entry.jpg](cuttherope-dx-entry.jpg) | [原页面 / Original page](https://yell0wsuit.github.io/cuttherope-dx/) | 网页版启动页 / Web edition launch screen |
 | [dark-colony-import.jpg](dark-colony-import.jpg) | [原页面 / Original page](https://edulazaro.github.io/open-dark-colony/) | 文件导入页 / File import screen |
+| [deus-ex-aerugo.jpg](deus-ex-aerugo.jpg) | [原页面 / Original page](https://www.youtube.com/watch?v=Bo8tDzzFeDg) | 作者原帖所链接的游戏演示视频缩略图 / Game footage thumbnail from the demo video linked by the author |
 | [diabloweb-entry.jpg](diabloweb-entry.jpg) | [原页面 / Original page](https://d07riv.github.io/diabloweb/) | 文件选择与演示入口 / File selection and demo entry |
 | [dino-entry.jpg](dino-entry.jpg) | [原页面 / Original page](https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html) | 演示准备画面 / Demo start screen |
 | [dk64-web-entry.jpg](dk64-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/donkey-kong-64/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
@@ -31,8 +32,10 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [isle-launcher.jpg](isle-launcher.jpg) | [原页面 / Original page](https://isle.pizza/) | 网页启动器 / Web launcher |
 | [marbleblast-gold-entry.jpg](marbleblast-gold-entry.jpg) | [原页面 / Original page](https://marbleblastgold.randomityguy.me) | Gold主菜单 / Gold main menu |
 | [mc3-web.jpg](mc3-web.jpg) | [原页面 / Original page](https://x.com/McGroin83/status/2119957078127108304) | The Gaming Emporium 原帖中的游戏配图 / Game image shared in The Gaming Emporium post |
+| [medievil-dans-revival.jpg](medievil-dans-revival.jpg) | [原页面 / Original page](https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/docs/screenshots/graveyard-gate.jpg) | 项目作者发布的墓园关卡截图 / Graveyard gameplay screenshot from the project author |
 | [micropolisjs-entry.jpg](micropolisjs-entry.jpg) | [原页面 / Original page](https://www.graememcc.co.uk/micropolisJS) | 欢迎页与地图预览 / Welcome screen and map preview |
 | [newshoes-entry.jpg](newshoes-entry.jpg) | [原页面 / Original page](https://newshoes.gg) | 当前游戏文件导入启动器 / Current game-data import launcher |
+| [openmcm2.jpg](openmcm2.jpg) | [原页面 / Original page](https://github.com/crspytopgn/openmcm2/blob/4e48427fce1b1a5f48dd9e116ebf6326f052424d/assets/readme/free-national.jpg) | 项目作者发布的 Free Pack 铜岭赛道竞速画面 / Copper Ridge race from the Free Pack, shown by the project author |
 | [openra-official-preview.jpg](openra-official-preview.jpg) | [原页面 / Original page](https://www.openra.net/) | 官网游戏预览 / Official-site game preview |
 | [panzer-marshal-entry.jpg](panzer-marshal-entry.jpg) | [原页面 / Original page](https://panzermarshal.com/) | 游戏主菜单 / Game main menu |
 | [phantom-hourglass-recomp.jpg](phantom-hourglass-recomp.jpg) | [原页面 / Original page](https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/docs/images/pc-16x9-gpu.jpg) | 项目作者发布的神殿实机画面 / Temple gameplay screenshot from the project author |
