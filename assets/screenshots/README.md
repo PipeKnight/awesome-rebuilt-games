@@ -26,9 +26,11 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [diabloweb-entry.jpg](diabloweb-entry.jpg) | [原页面 / Original page](https://d07riv.github.io/diabloweb/) | 文件选择与演示入口 / File selection and demo entry |
 | [dino-entry.jpg](dino-entry.jpg) | [原页面 / Original page](https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html) | 演示准备画面 / Demo start screen |
 | [dk64-web-entry.jpg](dk64-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/donkey-kong-64/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
+| [dsouls-nx.jpg](dsouls-nx.jpg) | [原页面 / Original page](https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/screenshots/tutorial-passage.jpg) | 项目作者在 Switch 上截取的教程走廊画面 / Tutorial passage captured by the author on a Switch |
 | [dwasm-entry.jpg](dwasm-entry.jpg) | [原页面 / Original page](https://dwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
 | [f1-ce-recomp.png](f1-ce-recomp.png) | [原页面 / Original page](https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/tag/0.0.2) | 上游 0.0.2 发行页的发车画面 / Starting-grid screenshot from the upstream 0.0.2 release |
 | [goldenballoon-entry.jpg](goldenballoon-entry.jpg) | [原页面 / Original page](https://akratch.github.io/golden-balloon/) | 当前ROM导入页 / Current ROM import page |
+| [holiday-island-port.jpg](holiday-island-port.jpg) | [原页面 / Original page](https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/docs/screens/game_tutorial.jpg) | 项目作者发布的教程岛经营画面 / Tutorial island screenshot from the port author |
 | [isle-launcher.jpg](isle-launcher.jpg) | [原页面 / Original page](https://isle.pizza/) | 网页启动器 / Web launcher |
 | [marbleblast-gold-entry.jpg](marbleblast-gold-entry.jpg) | [原页面 / Original page](https://marbleblastgold.randomityguy.me) | Gold主菜单 / Gold main menu |
 | [mc3-web.jpg](mc3-web.jpg) | [原页面 / Original page](https://x.com/McGroin83/status/2119957078127108304) | The Gaming Emporium 原帖中的游戏配图 / Game image shared in The Gaming Emporium post |
@@ -36,7 +38,9 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [micropolisjs-entry.jpg](micropolisjs-entry.jpg) | [原页面 / Original page](https://www.graememcc.co.uk/micropolisJS) | 欢迎页与地图预览 / Welcome screen and map preview |
 | [newshoes-entry.jpg](newshoes-entry.jpg) | [原页面 / Original page](https://newshoes.gg) | 当前游戏文件导入启动器 / Current game-data import launcher |
 | [openmcm2.jpg](openmcm2.jpg) | [原页面 / Original page](https://github.com/crspytopgn/openmcm2/blob/4e48427fce1b1a5f48dd9e116ebf6326f052424d/assets/readme/free-national.jpg) | 项目作者发布的 Free Pack 铜岭赛道竞速画面 / Copper Ridge race from the Free Pack, shown by the project author |
+| [openmerc.jpg](openmerc.jpg) | [原页面 / Original page](https://github.com/sidreshot/openMERC/blob/v0.2.5/docs/screenshots/tokyo-window-high.jpg) | 项目作者发布的东京场景和玻璃雨滴效果截图 / Tokyo scene with rain on glass, captured by the project author |
 | [openra-official-preview.jpg](openra-official-preview.jpg) | [原页面 / Original page](https://www.openra.net/) | 官网游戏预览 / Official-site game preview |
+| [openswos.png](openswos.png) | [原页面 / Original page](https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/images/screenshots/03_match_stand.png) | 项目作者发布的看台视角比赛截图 / Stand-camera match screenshot from the project author |
 | [panzer-marshal-entry.jpg](panzer-marshal-entry.jpg) | [原页面 / Original page](https://panzermarshal.com/) | 游戏主菜单 / Game main menu |
 | [phantom-hourglass-recomp.jpg](phantom-hourglass-recomp.jpg) | [原页面 / Original page](https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/docs/images/pc-16x9-gpu.jpg) | 项目作者发布的神殿实机画面 / Temple gameplay screenshot from the project author |
 | [pyrrhus.png](pyrrhus.png) | [原页面 / Original page](https://github.com/undecuple/project-pyrrhus/blob/main/docs/SCREENSHOTS.md) | 上游在 Proton 下运行首关科林斯河的画面 / Upstream screenshot of the first level, Corinth River, under Proton |
@@ -46,7 +50,9 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [sdlpal-entry.jpg](sdlpal-entry.jpg) | [原页面 / Original page](https://sdlpal.github.io/demo/sdlpal.html) | 当前资源导入启动页 / Current resource import launcher |
 | [silent-hill-upstream.png](silent-hill-upstream.png) | [原页面 / Original page](https://sh1pc.com/) | 作者官网提供的移植截图 / Port screenshot from the author’s website |
 | [snail-mail-entry.jpg](snail-mail-entry.jpg) | [原页面 / Original page](https://snail.banteg.xyz) | 点击启动画面 / Click-to-play screen |
+| [soul-sacrifice-delta-recomp.jpg](soul-sacrifice-delta-recomp.jpg) | [原页面 / Original page](https://vita-recomps.github.io/ss-delta/assets/screenshots/quest-moon.jpg) | 项目官网提供的月下任务场景截图 / Moonlit quest screenshot from the project gallery |
 | [soulcalibur2-recomp.jpg](soulcalibur2-recomp.jpg) | [原页面 / Original page](https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md) | 上游提供的平八对 Spawn 游戏画面 / Upstream gameplay screenshot of Heihachi versus Spawn |
+| [spirited-drive.png](spirited-drive.png) | [原页面 / Original page](https://bytesnrust.com/assets/screens/race-1.png) | 项目官网提供的红色 Ferrari 512 TR 竞速画面 / Red Ferrari 512 TR racing screenshot from the project site |
 | [timesplitters2-native.jpg](timesplitters2-native.jpg) | [原页面 / Original page](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md) | 上游提供的西伯利亚关卡游戏画面 / Upstream screenshot of the Siberia level |
 | [tmb-bozos.jpg](tmb-bozos.jpg) | [原页面 / Original page](https://github.com/TheBozos/TMB_Recomp/blob/main/README.md) | 上游移植版垃圾场战斗画面 / Junkyard match screenshot from the upstream port |
 | [tmnt-port.png](tmnt-port.png) | [原页面 / Original page](https://github.com/cheviman/tmnt-port/blob/main/README.md) | 上游提供的四人街头游戏画面 / Upstream screenshot of four turtles in the street |
