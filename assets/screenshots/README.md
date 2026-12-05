@@ -30,9 +30,11 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [dwasm-entry.jpg](dwasm-entry.jpg) | [原页面 / Original page](https://dwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
 | [f1-ce-recomp.png](f1-ce-recomp.png) | [原页面 / Original page](https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/tag/0.0.2) | 上游 0.0.2 发行页的发车画面 / Starting-grid screenshot from the upstream 0.0.2 release |
 | [goldenballoon-entry.jpg](goldenballoon-entry.jpg) | [原页面 / Original page](https://akratch.github.io/golden-balloon/) | 当前ROM导入页 / Current ROM import page |
+| [gran-turismo-4-regpu.jpg](gran-turismo-4-regpu.jpg) | [原页面 / Original page](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/docs/screenshots/capri.jpg) | 项目作者发布的卡普里赛道画面，由游戏电脑驾驶 / Capri race captured by the project author with computer-controlled driving |
 | [holiday-island-port.jpg](holiday-island-port.jpg) | [原页面 / Original page](https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/docs/screens/game_tutorial.jpg) | 项目作者发布的教程岛经营画面 / Tutorial island screenshot from the port author |
 | [isle-launcher.jpg](isle-launcher.jpg) | [原页面 / Original page](https://isle.pizza/) | 网页启动器 / Web launcher |
 | [marbleblast-gold-entry.jpg](marbleblast-gold-entry.jpg) | [原页面 / Original page](https://marbleblastgold.randomityguy.me) | Gold主菜单 / Gold main menu |
+| [max-payne-re.jpg](max-payne-re.jpg) | [原页面 / Original page](https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/docs/screens/garage.jpg) | 项目作者发布的停车场场景截图 / Parking garage screenshot from the project author |
 | [mc3-web.jpg](mc3-web.jpg) | [原页面 / Original page](https://x.com/McGroin83/status/2119957078127108304) | The Gaming Emporium 原帖中的游戏配图 / Game image shared in The Gaming Emporium post |
 | [medievil-dans-revival.jpg](medievil-dans-revival.jpg) | [原页面 / Original page](https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/docs/screenshots/graveyard-gate.jpg) | 项目作者发布的墓园关卡截图 / Graveyard gameplay screenshot from the project author |
 | [micropolisjs-entry.jpg](micropolisjs-entry.jpg) | [原页面 / Original page](https://www.graememcc.co.uk/micropolisJS) | 欢迎页与地图预览 / Welcome screen and map preview |
@@ -49,6 +51,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [rush2049-entry.jpg](rush2049-entry.jpg) | [原页面 / Original page](https://n64hub.com/rush-2049/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [sdlpal-entry.jpg](sdlpal-entry.jpg) | [原页面 / Original page](https://sdlpal.github.io/demo/sdlpal.html) | 当前资源导入启动页 / Current resource import launcher |
 | [silent-hill-upstream.png](silent-hill-upstream.png) | [原页面 / Original page](https://sh1pc.com/) | 作者官网提供的移植截图 / Port screenshot from the author’s website |
+| [skyroads-definitive.png](skyroads-definitive.png) | [原页面 / Original page](https://github.com/missingno7/skyroads_definitive/blob/v0.1.0/docs/media/enhanced.png) | 项目作者发布的 Road 10 增强 3D 画面 / Enhanced 3D view of Road 10 from the project author |
 | [snail-mail-entry.jpg](snail-mail-entry.jpg) | [原页面 / Original page](https://snail.banteg.xyz) | 点击启动画面 / Click-to-play screen |
 | [soul-sacrifice-delta-recomp.jpg](soul-sacrifice-delta-recomp.jpg) | [原页面 / Original page](https://vita-recomps.github.io/ss-delta/assets/screenshots/quest-moon.jpg) | 项目官网提供的月下任务场景截图 / Moonlit quest screenshot from the project gallery |
 | [soulcalibur2-recomp.jpg](soulcalibur2-recomp.jpg) | [原页面 / Original page](https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md) | 上游提供的平八对 Spawn 游戏画面 / Upstream gameplay screenshot of Heihachi versus Spawn |
@@ -56,6 +59,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [timesplitters2-native.jpg](timesplitters2-native.jpg) | [原页面 / Original page](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md) | 上游提供的西伯利亚关卡游戏画面 / Upstream screenshot of the Siberia level |
 | [tmb-bozos.jpg](tmb-bozos.jpg) | [原页面 / Original page](https://github.com/TheBozos/TMB_Recomp/blob/main/README.md) | 上游移植版垃圾场战斗画面 / Junkyard match screenshot from the upstream port |
 | [tmnt-port.png](tmnt-port.png) | [原页面 / Original page](https://github.com/cheviman/tmnt-port/blob/main/README.md) | 上游提供的四人街头游戏画面 / Upstream screenshot of four turtles in the street |
+| [tropico1-recomp.png](tropico1-recomp.png) | [原页面 / Original page](https://github.com/user-attachments/assets/f88a9084-e557-494c-a4de-668064226cdd) | 项目作者发布的宽屏海岛游戏画面 / Widescreen island screenshot from the project author |
 | [ultima6-setup.jpg](ultima6-setup.jpg) | [原页面 / Original page](https://ultima6.2lab.ai/) | 设置入口 / Setup screen |
 | [ultratears.png](ultratears.png) | [原页面 / Original page](https://github.com/kuraeow/ultratears/blob/main/README.md) | 上游 README 的 UltraTears 标题图 / UltraTears title artwork from the upstream README |
 | [untangle-entry.jpg](untangle-entry.jpg) | [原页面 / Original page](https://az9713.github.io/untangle-rebuild/rebuild/index.html) | 棋盘画面 / Puzzle board |
