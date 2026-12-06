@@ -26,11 +26,14 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [diabloweb-entry.jpg](diabloweb-entry.jpg) | [原页面 / Original page](https://d07riv.github.io/diabloweb/) | 文件选择与演示入口 / File selection and demo entry |
 | [dino-entry.jpg](dino-entry.jpg) | [原页面 / Original page](https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html) | 演示准备画面 / Demo start screen |
 | [dk64-web-entry.jpg](dk64-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/donkey-kong-64/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
+| [doom-eternal-recomp.jpg](doom-eternal-recomp.jpg) | [原页面 / Original page](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/docs/screenshot.jpg) | 作者在 Apple M5 上捕获的过场画面 / In-game cutscene captured by the project author on Apple M5 |
 | [dsouls-nx.jpg](dsouls-nx.jpg) | [原页面 / Original page](https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/screenshots/tutorial-passage.jpg) | 项目作者在 Switch 上截取的教程走廊画面 / Tutorial passage captured by the author on a Switch |
 | [dwasm-entry.jpg](dwasm-entry.jpg) | [原页面 / Original page](https://dwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
 | [f1-ce-recomp.png](f1-ce-recomp.png) | [原页面 / Original page](https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/tag/0.0.2) | 上游 0.0.2 发行页的发车画面 / Starting-grid screenshot from the upstream 0.0.2 release |
+| [god-of-war-chains-of-olympus-psp-web.jpg](god-of-war-chains-of-olympus-psp-web.jpg) | [原页面 / Original page](https://github.com/snuri00/psp-web-recomp/blob/main/docs/media/demo.mp4) | 作者浏览器演示视频中的战斗画面 / Combat frame from the project author’s browser demonstration |
 | [goldenballoon-entry.jpg](goldenballoon-entry.jpg) | [原页面 / Original page](https://akratch.github.io/golden-balloon/) | 当前ROM导入页 / Current ROM import page |
 | [gran-turismo-4-regpu.jpg](gran-turismo-4-regpu.jpg) | [原页面 / Original page](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/docs/screenshots/capri.jpg) | 项目作者发布的卡普里赛道画面，由游戏电脑驾驶 / Capri race captured by the project author with computer-controlled driving |
+| [halo-3-summers-port.jpg](halo-3-summers-port.jpg) | [原页面 / Original page](https://x.com/summers_aaron_a/status/2126282657579335952/photo/3) | 作者发布的 PC 移植标题菜单 / PC port title menu from the project author |
 | [holiday-island-port.jpg](holiday-island-port.jpg) | [原页面 / Original page](https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/docs/screens/game_tutorial.jpg) | 项目作者发布的教程岛经营画面 / Tutorial island screenshot from the port author |
 | [isle-launcher.jpg](isle-launcher.jpg) | [原页面 / Original page](https://isle.pizza/) | 网页启动器 / Web launcher |
 | [marbleblast-gold-entry.jpg](marbleblast-gold-entry.jpg) | [原页面 / Original page](https://marbleblastgold.randomityguy.me) | Gold主菜单 / Gold main menu |
@@ -50,12 +53,14 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [qwasm2-entry.jpg](qwasm2-entry.jpg) | [原页面 / Original page](https://qwasm2.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
 | [rush2049-entry.jpg](rush2049-entry.jpg) | [原页面 / Original page](https://n64hub.com/rush-2049/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [sdlpal-entry.jpg](sdlpal-entry.jpg) | [原页面 / Original page](https://sdlpal.github.io/demo/sdlpal.html) | 当前资源导入启动页 / Current resource import launcher |
+| [silent-hill-4-xbox-recomp.png](silent-hill-4-xbox-recomp.png) | [原页面 / Original page](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/docs/screenshots/hallway.png) | 作者发布的游戏走廊画面 / In-game hallway screenshot from the project author |
 | [silent-hill-upstream.png](silent-hill-upstream.png) | [原页面 / Original page](https://sh1pc.com/) | 作者官网提供的移植截图 / Port screenshot from the author’s website |
 | [skyroads-definitive.png](skyroads-definitive.png) | [原页面 / Original page](https://github.com/missingno7/skyroads_definitive/blob/v0.1.0/docs/media/enhanced.png) | 项目作者发布的 Road 10 增强 3D 画面 / Enhanced 3D view of Road 10 from the project author |
 | [snail-mail-entry.jpg](snail-mail-entry.jpg) | [原页面 / Original page](https://snail.banteg.xyz) | 点击启动画面 / Click-to-play screen |
 | [soul-sacrifice-delta-recomp.jpg](soul-sacrifice-delta-recomp.jpg) | [原页面 / Original page](https://vita-recomps.github.io/ss-delta/assets/screenshots/quest-moon.jpg) | 项目官网提供的月下任务场景截图 / Moonlit quest screenshot from the project gallery |
 | [soulcalibur2-recomp.jpg](soulcalibur2-recomp.jpg) | [原页面 / Original page](https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md) | 上游提供的平八对 Spawn 游戏画面 / Upstream gameplay screenshot of Heihachi versus Spawn |
 | [spirited-drive.png](spirited-drive.png) | [原页面 / Original page](https://bytesnrust.com/assets/screens/race-1.png) | 项目官网提供的红色 Ferrari 512 TR 竞速画面 / Red Ferrari 512 TR racing screenshot from the project site |
+| [the-beatles-rock-band-recomp.jpg](the-beatles-rock-band-recomp.jpg) | [原页面 / Original page](https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/images/gameplay.jpg) | 项目作者发布的宽屏吉他演奏画面 / Ultrawide guitar gameplay screenshot from the project author |
 | [timesplitters2-native.jpg](timesplitters2-native.jpg) | [原页面 / Original page](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md) | 上游提供的西伯利亚关卡游戏画面 / Upstream screenshot of the Siberia level |
 | [tmb-bozos.jpg](tmb-bozos.jpg) | [原页面 / Original page](https://github.com/TheBozos/TMB_Recomp/blob/main/README.md) | 上游移植版垃圾场战斗画面 / Junkyard match screenshot from the upstream port |
 | [tmnt-port.png](tmnt-port.png) | [原页面 / Original page](https://github.com/cheviman/tmnt-port/blob/main/README.md) | 上游提供的四人街头游戏画面 / Upstream screenshot of four turtles in the street |
@@ -68,5 +73,6 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [weltendaemmerung-entry.jpg](weltendaemmerung-entry.jpg) | [原页面 / Original page](https://s-macke.github.io/weltendaemmerung/) | 当前标题页 / Current title screen |
 | [wipeout-entry.jpg](wipeout-entry.jpg) | [原页面 / Original page](https://phoboslab.org/wipegame/) | 网页版本选择页 / Browser edition selection page |
 | [wwasm-entry.jpg](wwasm-entry.jpg) | [原页面 / Original page](https://wwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
+| [xenoblade-chronicles-2-switch-2-recomp.jpg](xenoblade-chronicles-2-switch-2-recomp.jpg) | [原页面 / Original page](https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/images/gormott-field-301.jpg) | 作者在重编译版中捕获的古拉原野画面 / Gormott field in the recompilation, captured by the project author |
 | [z2rs-import.jpg](z2rs-import.jpg) | [原页面 / Original page](https://z2rs.com/) | ROM导入页 / ROM import screen |
 | [zelda-web-entry.jpg](zelda-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/majoras-mask/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |

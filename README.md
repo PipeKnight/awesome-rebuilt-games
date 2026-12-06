@@ -6,7 +6,7 @@ Discover decompiled, recompiled, reimplemented and ported games. See images, sup
 
 [Game data sources](RESOURCES.en.md) · [Contribute](CONTRIBUTING.md)
 
-208 showcase projects · 91 browser links.
+214 showcase projects · 91 browser links.
 
 Ready-to-run projects and source builds are listed separately. Build entries state the platforms, instructions and original files required; compiling may still require a ROM or game data.
 
@@ -16,14 +16,16 @@ Ready-to-run projects and source builds are listed separately. Build entries sta
 
 Today's additions are listed first; the remaining games follow the detail sections. Select a game to jump to its details.
 
-### Today's additions (2026-12-05)
+### Today's additions (2026-12-06)
 
 | Game | Access | Genre |
 | --- | --- | --- |
-| [Gran Turismo 4 · ReGPU](#game-gran-turismo-4-regpu) | Source build | Racing &amp; driving |
-| [Tropico · Tropico1Recomp](#game-tropico1-recomp) | Source build | Simulation, management &amp; building |
-| [Max Payne · WebAssembly Recompilation](#game-max-payne-re) | Source build | Shooters &amp; bullet hell |
-| [SkyRoads · Definitive](#game-skyroads-definitive) | Source build | Racing &amp; driving |
+| [God of War: Chains of Olympus · PSP Web Recomp](#game-god-of-war-chains-of-olympus-psp-web) | Source build | Action &amp; adventure |
+| [Xenoblade Chronicles 2 · Switch 2 Edition Recomp](#game-xenoblade-chronicles-2-switch-2-recomp) | Source build | Role-playing |
+| [Halo 3 · Native Port](#game-halo-3-summers-port) | Source build | Shooters &amp; bullet hell |
+| [DOOM Eternal · Apple Silicon Recomp](#game-doom-eternal-recomp) | Source build | Shooters &amp; bullet hell |
+| [Silent Hill 4: The Room · Xbox Recomp](#game-silent-hill-4-xbox-recomp) | Source build | Action &amp; adventure |
+| [The Beatles: Rock Band · Recomp](#game-the-beatles-rock-band-recomp) | Source build | Rhythm |
 
 ### Run in browser
 
@@ -101,7 +103,6 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Daggerfall Unity](#game-daggerfall-unity) | Download | Role-playing |
 | [Cube 2: Sauerbraten · Sour](#game-sour) | Download | Shooters &amp; bullet hell |
 | [Crystal Caves · OpenCrystalCaves Episode 1](#game-open-crystal-caves) | Download | Platformers |
-| [Race Driver: GRID (2008) · DRIG](#game-drig) | Download | Racing &amp; driving |
 | [RollerCoaster Tycoon 2 · OpenRCT2](#game-openrct2-openrct2) | Source build | Simulation, management &amp; building |
 | [Diablo and Hellfire · DevilutionX](#game-diasurgical-devilutionx) | Source build | Role-playing |
 | [VVVVVV · Source release](#game-vvvvvv) | Source build | Platformers |
@@ -202,6 +203,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Touhou 9.5: Shoot the Bullet](#game-th095) | Source build | Shooters &amp; bullet hell |
 | [Twisted Metal: Black · The Bozos](#game-tmb-bozos) | Source build | Racing &amp; driving |
 | [TimeSplitters 2 · Native PC Port](#game-timesplitters2-native) | Source build | Shooters &amp; bullet hell |
+| [Gran Turismo 4 · ReGPU](#game-gran-turismo-4-regpu) | Source build | Racing &amp; driving |
 | [SegaSonic The Hedgehog · native port](#game-segasonic-native) | Source build | Platformers |
 | [X-Men 2: Clone Wars · XMen2 PC](#game-xmen2-pc) | Source build | Action &amp; adventure |
 | [Mirror’s Edge for iPad · Glassline](#game-glassline) | Source build | Platformers |
@@ -227,6 +229,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Ultima VI — Amiga port](#game-ultima6) | Source build / browser | Role-playing |
 | [GunZ: The Duel · GunZRs](#game-gunzrs) | Source build | Shooters &amp; bullet hell |
 | [American McGee’s Alice · Alice Web](#game-alice-web) | Source build / browser | Action &amp; adventure |
+| [Tropico · Tropico1Recomp](#game-tropico1-recomp) | Source build | Simulation, management &amp; building |
 | [Conker&#x27;s Bad Fur Day · n64hub web fork](#game-conker-web) | Source build / browser | Platformers |
 | [Diablo II · Rust/WASM prototype](#game-diablo2-rust-wasm) | Source build | Role-playing |
 | [Open Dark Colony](#game-dark-colony) | Source build / browser | Strategy &amp; tower defense |
@@ -238,6 +241,9 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Chessmaster 9000 · Chessmaster-Web](#game-chessmaster-web) | Source build / browser | Strategy &amp; tower defense |
 | [Dicing Knight. · Native recompilation](#game-dicing-knight) | Source build | Role-playing |
 | [Holiday Island · Source Port](#game-holiday-island-port) | Source build | Simulation, management &amp; building |
+| [Max Payne · WebAssembly Recompilation](#game-max-payne-re) | Source build | Shooters &amp; bullet hell |
+| [SkyRoads · Definitive](#game-skyroads-definitive) | Source build | Racing &amp; driving |
+| [Race Driver: GRID (2008) · DRIG](#game-drig) | Download | Racing &amp; driving |
 
 
 ## Run in browser
@@ -2016,7 +2022,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-105. <a name="game-gta-vcs"></a>**Grand Theft Auto: Vice City Stories · PS2 recompilation**
+105. <a name="game-god-of-war-chains-of-olympus-psp-web"></a>**God of War: Chains of Olympus · PSP Web Recomp**
+
+     <a href="https://github.com/snuri00/psp-web-recomp/blob/main/README.md#port-a-game-of-your-own"><img src="assets/screenshots/god-of-war-chains-of-olympus-psp-web.jpg" width="760" alt="Combat frame from the project author’s browser demonstration"></a>
+
+     <sub>Combat frame from the project author’s browser demonstration <a href="https://github.com/snuri00/psp-web-recomp/blob/main/docs/media/demo.mp4">Image source</a></sub>
+
+     Fight through a mythological world as Kratos. The project compiles the original PSP program to WebAssembly for a local browser.
+
+     **Platforms:** Build on Linux, then open in a WebGL2-capable browser
+
+     **Run:** Follow the guide to build a local web page with CMake, Ninja, C++20, Python 3 and Emscripten, then start the local server.
+
+     **Required files:** Your own PSP disc image or extracted data. The build needs a decrypted game executable usable by the toolchain.
+
+     [**Build instructions**](https://github.com/snuri00/psp-web-recomp/blob/main/README.md#port-a-game-of-your-own) · [Project source](https://github.com/snuri00/psp-web-recomp)
+
+     [↑ Back to directory](#game-index)
+
+106. <a name="game-gta-vcs"></a>**Grand Theft Auto: Vice City Stories · PS2 recompilation**
 
      <a href="https://github.com/gothamor/gta-vcs-recomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/e492802d-e081-4677-9d23-706db672b35d" width="760" alt="Gameplay screenshot from an upstream user mission report"></a>
 
@@ -2034,7 +2058,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-106. <a name="game-scda-xbe"></a>**Splinter Cell: Double Agent · Xbox recompilation**
+107. <a name="game-scda-xbe"></a>**Splinter Cell: Double Agent · Xbox recompilation**
 
      <a href="https://github.com/TGP482/SCDA-XBERecomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/52b7ed68-cb87-466e-847b-8364589a6d8b" width="760" alt="Gameplay image from the upstream README’s graphics comparison"></a>
 
@@ -2052,7 +2076,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-107. <a name="game-project-midas"></a>**GoldenEye 007 · Project Midas**
+108. <a name="game-project-midas"></a>**GoldenEye 007 · Project Midas**
 
      <a href="https://github.com/murkantor/Project-Midas/blob/main/readme.md"><img src="https://raw.githubusercontent.com/murkantor/Project-Midas/main/port/include/presskit/PM%20thin%201%20-%20full.png" width="760" alt="Upstream project title graphic"></a>
 
@@ -2070,7 +2094,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-108. <a name="game-fh1-reimagined"></a>**Forza Horizon 1 · ReImagined**
+109. <a name="game-fh1-reimagined"></a>**Forza Horizon 1 · ReImagined**
 
      <a href="https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/main/README.md"><img src="https://raw.githubusercontent.com/FH1-ReImagined/ForzaHorizon1-ReImagined/main/docs/images/forza-race.jpg" width="760" alt="Gameplay image supplied by the upstream project"></a>
 
@@ -2088,7 +2112,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-109. <a name="game-goldeneye-jkdansereau"></a>**GoldenEye 007 · jkdansereau port**
+110. <a name="game-xenoblade-chronicles-2-switch-2-recomp"></a>**Xenoblade Chronicles 2 · Switch 2 Edition Recomp**
+
+     <a href="https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/BUILD.md"><img src="assets/screenshots/xenoblade-chronicles-2-switch-2-recomp.jpg" width="760" alt="Gormott field in the recompilation, captured by the project author"></a>
+
+     <sub>Gormott field in the recompilation, captured by the project author <a href="https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/images/gormott-field-301.jpg">Image source</a></sub>
+
+     Explore islands carried by Titans and fight alongside Blades. The project recompiles the Switch 2 edition for Windows with Vulkan rendering.
+
+     **Platforms:** Windows 11 x64 with Vulkan 1.3; author validation focused on AMD RX 6800 XT
+
+     **Run:** Extract the release and select your game dump in the launcher to build locally. For a source build, see the guide for VS Build Tools, LLVM, CMake, Ninja and the Vulkan SDK.
+
+     **Required files:** Your own retail Nintendo Switch 2 Edition v3.0.1 as a .nup or as extracted ExeFS and RomFS.
+
+     [**Build instructions**](https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/BUILD.md) · [Project source](https://github.com/weile10000/xc2-ns2-recomp) · [Download release](https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.3.5)
+
+     [↑ Back to directory](#game-index)
+
+111. <a name="game-goldeneye-jkdansereau"></a>**GoldenEye 007 · jkdansereau port**
 
      <a href="https://github.com/jkdansereau/goldeneye-pc-port/blob/main/docs/building.md"><img src="https://raw.githubusercontent.com/jkdansereau/goldeneye-pc-port/main/docs/img/shots/feature-splitscreen.jpg" width="760" alt="Upstream split-screen screenshot"></a>
 
@@ -2106,7 +2148,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-110. <a name="game-metroid-dread-recomp"></a>**Metroid Dread · PC recompilation preview**
+112. <a name="game-metroid-dread-recomp"></a>**Metroid Dread · PC recompilation preview**
 
      <a href="https://github.com/yozander2009-stack/Metroid-Dread-Recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/yozander2009-stack/Metroid-Dread-Recomp/main/docs/images/play-screen.png" width="760" alt="PC launcher page supplied by the upstream project"></a>
 
@@ -2124,7 +2166,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-111. <a name="game-mhgu-recomp"></a>**Monster Hunter Generations Ultimate · MHGU Recomp**
+113. <a name="game-mhgu-recomp"></a>**Monster Hunter Generations Ultimate · MHGU Recomp**
 
      <a href="https://github.com/morerokk/MHGURecomp/blob/master/README.md"><img src="https://github.com/user-attachments/assets/fd759ba1-0c58-4390-96bb-ca81801492e7" width="760" alt="Village screenshot from an upstream speech-bubble rendering issue"></a>
 
@@ -2142,7 +2184,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-112. <a name="game-openshao"></a>**Mortal Kombat: Shaolin Monks · OpenShao**
+114. <a name="game-openshao"></a>**Mortal Kombat: Shaolin Monks · OpenShao**
 
      <a href="https://github.com/OAleex/OpenShao/blob/main/README.md"><img src="https://github.com/user-attachments/assets/ef3f39eb-ba93-4d82-a6c7-e40dd2ab1db7" width="760" alt="Gameplay screenshot from an upstream issue report"></a>
 
@@ -2160,7 +2202,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-113. <a name="game-namco-2x-systems"></a>**Namco 2x Systems · arcade reconstructions**
+115. <a name="game-namco-2x-systems"></a>**Namco 2x Systems · arcade reconstructions**
 
      <a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="https://raw.githubusercontent.com/spacestate1/namco22-decompile/main/docs/images/raverace-widescreen.png" width="760" alt="Rave Racer racing screenshot supplied by the upstream project"></a>
 
@@ -2178,7 +2220,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-114. <a name="game-ctr-high-octane"></a>**Crash Team Racing · High Octane**
+116. <a name="game-ctr-high-octane"></a>**Crash Team Racing · High Octane**
 
      <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="https://raw.githubusercontent.com/Rinnegatamante/Crash-Team-Racing-High-Octane/vita/screenshots/game1.jpg" width="760" alt="Project image supplied by the author"></a>
 
@@ -2196,7 +2238,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-115. <a name="game-gt2-pc"></a>**Gran Turismo 2 · PC / Browser**
+117. <a name="game-gt2-pc"></a>**Gran Turismo 2 · PC / Browser**
 
      <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/main/docs/images/cockpit-0.5.0.png" width="760" alt="Project image supplied by the author"></a>
 
@@ -2214,7 +2256,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-116. <a name="game-doaxvb-native"></a>**Dead or Alive Xtreme Beach Volleyball · native port**
+118. <a name="game-doaxvb-native"></a>**Dead or Alive Xtreme Beach Volleyball · native port**
 
      <a href="https://github.com/NoRain211/doaxvb-re/blob/main/docs/building.md"><img src="https://github.com/NoRain211/doaxvb-re/releases/download/readme-media/doaxbv-match.jpg" width="760" alt="Native-port volleyball screenshot supplied by the upstream README"></a>
 
@@ -2232,7 +2274,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-117. <a name="game-goldenballoon"></a>**Diddy Kong Racing · Golden Balloon**
+119. <a name="game-halo-3-summers-port"></a>**Halo 3 · Native Port**
+
+     <a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/screenshots/halo-3-summers-port.jpg" width="760" alt="PC port title menu from the project author"></a>
+
+     <sub>PC port title menu from the project author <a href="https://x.com/summers_aaron_a/status/2126282657579335952/photo/3">Image source</a></sub>
+
+     A native port of the Xbox 360 game based on its decompilation, with campaign, split-screen and multiplayer modes.
+
+     **Platforms:** Windows and Linux x86-64, Android ARM64, with Vulkan 1.3
+
+     **Run:** Get the release for your platform and select the original disc image or extracted files on first launch. Desktop builds can also be built from source with Docker or Podman.
+
+     **Required files:** Your own retail Xbox 360 Halo 3 disc image or extracted disc files. Desktop source builds need the extracted files.
+
+     [**Build instructions**](https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source) · [Project source](https://github.com/summers-aaron/halo-3) · [Download release](https://github.com/summers-aaron/halo-3/releases/tag/v0.9.5)
+
+     [↑ Back to directory](#game-index)
+
+120. <a name="game-goldenballoon"></a>**Diddy Kong Racing · Golden Balloon**
 
      <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/screenshots/goldenballoon-entry.jpg" width="760" alt="Current ROM import page"></a>
 
@@ -2250,7 +2310,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-118. <a name="game-open1560"></a>**Midtown Madness · Open1560**
+121. <a name="game-open1560"></a>**Midtown Madness · Open1560**
 
      <a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/0x1F9F1/Open1560/master/extra/preview.png" width="760" alt="Upstream city driving preview"></a>
 
@@ -2268,7 +2328,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-119. <a name="game-troyedwardsjr-z2rs"></a>**Zelda II: The Adventure of Link · z2rs**
+122. <a name="game-troyedwardsjr-z2rs"></a>**Zelda II: The Adventure of Link · z2rs**
 
      <a href="https://github.com/troyedwardsjr/z2rs/blob/main/README.md"><img src="assets/screenshots/z2rs-import.jpg" width="760" alt="ROM import screen"></a>
 
@@ -2286,7 +2346,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-120. <a name="game-dune-dynasty"></a>**Dune II · Dune Dynasty**
+123. <a name="game-dune-dynasty"></a>**Dune II · Dune Dynasty**
 
      <a href="https://github.com/gameflorist/dunedynasty/blob/master/README.md"><img src="https://raw.githubusercontent.com/gameflorist/dunedynasty/master/docs/screenshots.jpg" width="760" alt="Upstream gameplay and menu screenshot collage"></a>
 
@@ -2304,7 +2364,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-121. <a name="game-tekken-tag2-shihab"></a>**Tekken Tag Tournament 2 · Shihab PC port**
+124. <a name="game-tekken-tag2-shihab"></a>**Tekken Tag Tournament 2 · Shihab PC port**
 
      <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/shihabal3amri/tekken-tag-tournament-2-pc/main/.github/assets/screens/00-hero-lei-china.jpg" width="760" alt="Upstream fight screenshot"></a>
 
@@ -2322,7 +2382,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-122. <a name="game-gravity-rush2-pc"></a>**Gravity Rush 2 · native PC port**
+125. <a name="game-gravity-rush2-pc"></a>**Gravity Rush 2 · native PC port**
 
      <a href="https://github.com/HayatoG/gr2_pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/HayatoG/gr2_pc/main/docs/screenshots/04-gameplay.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -2340,7 +2400,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-123. <a name="game-witch-time"></a>**Bayonetta 3 · Witch Time**
+126. <a name="game-witch-time"></a>**Bayonetta 3 · Witch Time**
 
      <a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="https://github.com/user-attachments/assets/a8e4d26b-d997-4f93-b4a9-fbc1f44bf7d5" width="760" alt="Cutscene screenshot from an upstream graphics-defect report"></a>
 
@@ -2358,7 +2418,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-124. <a name="game-gow-native-pc"></a>**God of War · Native PC**
+127. <a name="game-gow-native-pc"></a>**God of War · Native PC**
 
      <a href="https://github.com/Vnnc1/gow-native-pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/cd034304-aac9-4815-8b40-e97e50624e7f" width="760" alt="Build-preparation interface from an upstream user issue; not a gameplay screenshot"></a>
 
@@ -2376,7 +2436,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-125. <a name="game-wipeout-pc"></a>**WipEout Omega Collection · PC port**
+128. <a name="game-wipeout-pc"></a>**WipEout Omega Collection · PC port**
 
      <a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/6e48d167-094c-4a1f-83ef-49d53bd3e383" width="760" alt="PS4-mode image from an upstream port issue report"></a>
 
@@ -2394,7 +2454,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-126. <a name="game-aoe-free-remake"></a>**Age of Empires / Rise of Rome · basic reimplementation**
+129. <a name="game-aoe-free-remake"></a>**Age of Empires / Rise of Rome · basic reimplementation**
 
      <a href="https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md"><img src="https://github.com/FolkertVanVerseveld/aoe/assets/5989565/4920f958-da29-44fd-a263-7ab0d5d9a5f6" width="760" alt="Basic map screenshot from the upstream README"></a>
 
@@ -2412,7 +2472,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-127. <a name="game-weeping-empire"></a>**The Legend of Zelda: Tears of the Kingdom · Weeping of the Empire**
+130. <a name="game-weeping-empire"></a>**The Legend of Zelda: Tears of the Kingdom · Weeping of the Empire**
 
      <a href="https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md"><img src="https://github.com/daniel-madrid-07/weeping-of-the-empire/releases/download/v0.1.1/screenshot-gliding.jpg" width="760" alt="Gliding screenshot from the author’s development build; not tested by this directory"></a>
 
@@ -2430,7 +2490,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-128. <a name="game-gow2-santi"></a>**Gears of War 2 · gow2-recomp**
+131. <a name="game-gow2-santi"></a>**Gears of War 2 · gow2-recomp**
 
      <a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="https://raw.githubusercontent.com/santiquiroz/gears-of-war-2-pc-port/master/docs/screenshots/act1-jacintomed.jpg" width="760" alt="Upstream screenshot of combat in the Act 1 hospital"></a>
 
@@ -2448,7 +2508,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-129. <a name="game-soulcalibur2-recomp"></a>**Soulcalibur II · Soulcalibur II Recomp**
+132. <a name="game-soulcalibur2-recomp"></a>**Soulcalibur II · Soulcalibur II Recomp**
 
      <a href="https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md#building-macos"><img src="assets/screenshots/soulcalibur2-recomp.jpg" width="760" alt="Upstream gameplay screenshot of Heihachi versus Spawn"></a>
 
@@ -2466,7 +2526,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-130. <a name="game-mcla-renan"></a>**Midnight Club: Los Angeles Complete Edition · Renan fork**
+133. <a name="game-mcla-renan"></a>**Midnight Club: Los Angeles Complete Edition · Renan fork**
 
      <a href="https://github.com/RenanQueiroz/mcla-recomp/blob/main/docs/building.md"><img src="https://github.com/user-attachments/assets/4b884999-5ada-4c1d-8443-bb248e4ce0c3" width="760" alt="Launcher settings from an upstream user report; not a gameplay screenshot"></a>
 
@@ -2484,7 +2544,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-131. <a name="game-phantom-hourglass-recomp"></a>**The Legend of Zelda: Phantom Hourglass · Recomp**
+134. <a name="game-phantom-hourglass-recomp"></a>**The Legend of Zelda: Phantom Hourglass · Recomp**
 
      <a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building"><img src="assets/screenshots/phantom-hourglass-recomp.jpg" width="760" alt="Temple gameplay screenshot from the project author"></a>
 
@@ -2502,7 +2562,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-132. <a name="game-th08"></a>**Touhou 8: Imperishable Night**
+135. <a name="game-th08"></a>**Touhou 8: Imperishable Night**
 
      <a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08-web/main/resources/th08-web-social-preview.jpg" width="760" alt="Upstream title preview"></a>
 
@@ -2520,7 +2580,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-133. <a name="game-magic-carpet2-hd"></a>**Magic Carpet 2 · Magic Carpet 2 HD**
+136. <a name="game-magic-carpet2-hd"></a>**Magic Carpet 2 · Magic Carpet 2 HD**
 
      <a href="https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md"><img src="https://github.com/user-attachments/assets/c6507af5-3be5-4a24-806f-9bb5338ece3b" width="760" alt="Upstream Configurator launcher interface; not a gameplay screenshot"></a>
 
@@ -2538,7 +2598,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-134. <a name="game-prime-remastered"></a>**Metroid Prime Remastered · PrimeRecomp**
+137. <a name="game-prime-remastered"></a>**Metroid Prime Remastered · PrimeRecomp**
 
      <a href="https://github.com/gminustwo/primerecomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/gminustwo/primerecomp/main/docs/landing_site.jpg" width="760" alt="Upstream gameplay screenshot of the Tallon IV landing site"></a>
 
@@ -2556,7 +2616,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-135. <a name="game-007-frwl-xbe"></a>**007: From Russia with Love · Xbox recompilation**
+138. <a name="game-007-frwl-xbe"></a>**007: From Russia with Love · Xbox recompilation**
 
      <a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/363e9317-6e84-47c4-882f-de36724157ce" width="760" alt="Recompilation settings screen from the upstream README"></a>
 
@@ -2574,7 +2634,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-136. <a name="game-timesplitters-fp"></a>**TimeSplitters: Future Perfect · Recomp**
+139. <a name="game-timesplitters-fp"></a>**TimeSplitters: Future Perfect · Recomp**
 
      <a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="https://raw.githubusercontent.com/TheDoffman/timesplitters-future-perfect-pc/main/docs/assets/gameplay-story1.jpg" width="760" alt="Upstream v0.3.2 story-mode screenshot"></a>
 
@@ -2592,7 +2652,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-137. <a name="game-brawl-recompiled"></a>**Super Smash Bros. Brawl · Brawl Recompiled**
+140. <a name="game-brawl-recompiled"></a>**Super Smash Bros. Brawl · Brawl Recompiled**
 
      <a href="https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/BrawlRecompiled/master/screenshots/05_castle_siege.jpg" width="760" alt="Gameplay image supplied by the upstream project"></a>
 
@@ -2610,7 +2670,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-138. <a name="game-soul-sacrifice-delta-recomp"></a>**Soul Sacrifice Delta · ss-delta**
+141. <a name="game-soul-sacrifice-delta-recomp"></a>**Soul Sacrifice Delta · ss-delta**
 
      <a href="https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md"><img src="assets/screenshots/soul-sacrifice-delta-recomp.jpg" width="760" alt="Moonlit quest screenshot from the project gallery"></a>
 
@@ -2628,7 +2688,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-139. <a name="game-medievil-dans-revival"></a>**MediEvil · Dan’s Revival**
+142. <a name="game-medievil-dans-revival"></a>**MediEvil · Dan’s Revival**
 
      <a href="https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/README.md#building-from-source"><img src="assets/screenshots/medievil-dans-revival.jpg" width="760" alt="Graveyard gameplay screenshot from the project author"></a>
 
@@ -2646,7 +2706,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-140. <a name="game-chupathingy"></a>**Halo: Combat Evolved · Chupathingy**
+143. <a name="game-chupathingy"></a>**Halo: Combat Evolved · Chupathingy**
 
      <a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="https://raw.githubusercontent.com/ChupathingyCE/chupathingyce/main/docs/screenshots/lobby.jpg" width="760" alt="Upstream multiplayer lobby screenshot"></a>
 
@@ -2664,7 +2724,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-141. <a name="game-pyrrhus"></a>**Killzone 2 · Project Pyrrhus**
+144. <a name="game-pyrrhus"></a>**Killzone 2 · Project Pyrrhus**
 
      <a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/screenshots/pyrrhus.png" width="760" alt="Upstream screenshot of the first level, Corinth River, under Proton"></a>
 
@@ -2682,7 +2742,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-142. <a name="game-openmerc"></a>**Soldier of Fortune · openMERC**
+145. <a name="game-openmerc"></a>**Soldier of Fortune · openMERC**
 
      <a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/screenshots/openmerc.jpg" width="760" alt="Tokyo scene with rain on glass, captured by the project author"></a>
 
@@ -2700,7 +2760,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-143. <a name="game-weltall"></a>**Xenogears · Weltall**
+146. <a name="game-weltall"></a>**Xenogears · Weltall**
 
      <a href="https://github.com/Roman215/Weltall/blob/main/README.md"><img src="https://github.com/user-attachments/assets/e55e7862-49ae-46b5-ba14-9b5ad9727418" width="760" alt="Gear dialogue screenshot from an upstream color-defect report"></a>
 
@@ -2718,7 +2778,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-144. <a name="game-echoes-unbound"></a>**Metroid Prime 2: Echoes · Echoes Unbound**
+147. <a name="game-echoes-unbound"></a>**Metroid Prime 2: Echoes · Echoes Unbound**
 
      <a href="https://github.com/Odrannnn/MetroidPrime2Port/blob/port/README.md"><img src="https://github.com/user-attachments/assets/efe38067-cc57-4ac1-b78c-dc155d4c3978" width="760" alt="Game screenshot from an upstream user report"></a>
 
@@ -2736,7 +2796,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-145. <a name="game-openswos"></a>**Sensible World of Soccer · OpenSWOS**
+148. <a name="game-openswos"></a>**Sensible World of Soccer · OpenSWOS**
 
      <a href="https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/BUILDING.md"><img src="assets/screenshots/openswos.png" width="760" alt="Stand-camera match screenshot from the project author"></a>
 
@@ -2754,7 +2814,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-146. <a name="game-rekhcom"></a>**Kingdom Hearts: Chain of Memories · ReKHCoM**
+149. <a name="game-rekhcom"></a>**Kingdom Hearts: Chain of Memories · ReKHCoM**
 
      <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="https://raw.githubusercontent.com/MatyMeatBoy/ReKHCoM/main/docs/screenshots/battle.png" width="760" alt="Project image supplied by the author"></a>
 
@@ -2772,7 +2832,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-147. <a name="game-code-veronica-ps3-recomp"></a>**Resident Evil Code: Veronica X · PS3 recompilation**
+150. <a name="game-code-veronica-ps3-recomp"></a>**Resident Evil Code: Veronica X · PS3 recompilation**
 
      <a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md"><img src="https://raw.githubusercontent.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/code-veronica/docs/images/gameplay-claire-red-room.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -2790,7 +2850,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-148. <a name="game-cps2-recomp"></a>**Capcom arcade recompilations · CPS-2 Recomp**
+151. <a name="game-cps2-recomp"></a>**Capcom arcade recompilations · CPS-2 Recomp**
 
      <a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/tmcleroy/cps2recomp/main/docs/screenshots/sfa2/training.png" width="760" alt="Street Fighter Alpha 2 training screenshot supplied by the upstream project"></a>
 
@@ -2808,7 +2868,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-149. <a name="game-smash4pc"></a>**Super Smash Bros. for Wii U · Smash 4 PC**
+152. <a name="game-smash4pc"></a>**Super Smash Bros. for Wii U · Smash 4 PC**
 
      <a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/Smash4PC/main/screenshots/match.jpg" width="760" alt="Upstream training scene on Luigi’s Mansion"></a>
 
@@ -2826,7 +2886,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-150. <a name="game-nfsu2-mac"></a>**Need for Speed: Underground 2 · Apple Silicon port**
+153. <a name="game-nfsu2-mac"></a>**Need for Speed: Underground 2 · Apple Silicon port**
 
      <a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/TalhaMudo/NFSU2Recomp/main/screenshots/selected/27_20260924_current-race.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -2844,7 +2904,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-151. <a name="game-fzero-forever"></a>**F-Zero · F-Zero Forever**
+154. <a name="game-fzero-forever"></a>**F-Zero · F-Zero Forever**
 
      <a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/RetroPortingToolKit/FZeroSNESRecomp/main/docs/screenshots/bs-forest-iii-race-21x9.png" width="760" alt="Upstream screenshot of a BS F-Zero expansion course"></a>
 
@@ -2862,7 +2922,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-152. <a name="game-dx-ball"></a>**DX-Ball 1.07**
+155. <a name="game-dx-ball"></a>**DX-Ball 1.07**
 
      <a href="https://github.com/N0zoM1z0/dx-ball/blob/main/docs/BUILD.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/dx-ball/main/resources/dxball-title.png" width="760" alt="Upstream title screen"></a>
 
@@ -2880,7 +2940,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-153. <a name="game-007-eon"></a>**007: Everything or Nothing · PC Recompilation**
+156. <a name="game-007-eon"></a>**007: Everything or Nothing · PC Recompilation**
 
      <a href="https://github.com/hk21x/007eon-recomp/blob/main/README.md#building-from-source-developers"><img src="assets/screenshots/007-eon.jpg" width="760" alt="PC port title preview from the upstream README"></a>
 
@@ -2898,7 +2958,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-154. <a name="game-odin-sphere-pc"></a>**Odin Sphere Leifthrasir · PC port**
+157. <a name="game-odin-sphere-pc"></a>**Odin Sphere Leifthrasir · PC port**
 
      <a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/5a94903d-2680-4679-9098-6cb0cb305b8b" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -2916,7 +2976,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-155. <a name="game-spirited-drive"></a>**The Need for Speed Special Edition · Spirited Drive**
+158. <a name="game-spirited-drive"></a>**The Need for Speed Special Edition · Spirited Drive**
 
      <a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/screenshots/spirited-drive.png" width="760" alt="Red Ferrari 512 TR racing screenshot from the project site"></a>
 
@@ -2934,7 +2994,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-156. <a name="game-tmnt-port"></a>**Teenage Mutant Ninja Turtles (1989) · Native Port**
+159. <a name="game-tmnt-port"></a>**Teenage Mutant Ninja Turtles (1989) · Native Port**
 
      <a href="https://github.com/cheviman/tmnt-port/blob/main/README.md#building-it"><img src="assets/screenshots/tmnt-port.png" width="760" alt="Upstream screenshot of four turtles in the street"></a>
 
@@ -2952,7 +3012,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-157. <a name="game-torchlight-rekindled"></a>**Torchlight · Rekindled**
+160. <a name="game-torchlight-rekindled"></a>**Torchlight · Rekindled**
 
      <a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="https://raw.githubusercontent.com/GreenSwampDweller/torchlight-rekindled/main/android.jpg" width="760" alt="Android mine screenshot supplied by the upstream project"></a>
 
@@ -2970,7 +3030,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-158. <a name="game-killzone3-helghast"></a>**Killzone 3 · Project Helghast early port**
+161. <a name="game-killzone3-helghast"></a>**Killzone 3 · Project Helghast early port**
 
      <a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="https://raw.githubusercontent.com/undecuple/project-helghast/main/docs/screenshots/20261027-191315Z_kz3-frozen-shores-firefight.webp" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -2988,7 +3048,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-159. <a name="game-stunts-hd"></a>**Stunts HD**
+162. <a name="game-stunts-hd"></a>**Stunts HD**
 
      <a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="https://raw.githubusercontent.com/mr-finster/stunts-hd/main/stunts/logo-hd.png" width="760" alt="Project title preview"></a>
 
@@ -3006,7 +3066,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-160. <a name="game-f1-ce-recomp"></a>**Formula One Championship Edition · F1 CE Recomp**
+163. <a name="game-f1-ce-recomp"></a>**Formula One Championship Edition · F1 CE Recomp**
 
      <a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/screenshots/f1-ce-recomp.png" width="760" alt="Starting-grid screenshot from the upstream 0.0.2 release"></a>
 
@@ -3024,7 +3084,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-161. <a name="game-baroque-native"></a>**Baroque · Native PC Port**
+164. <a name="game-baroque-native"></a>**Baroque · Native PC Port**
 
      <a href="https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source"><img src="assets/screenshots/baroque-decomp.jpg" width="760" alt="In-game dialogue screenshot from the project author"></a>
 
@@ -3042,7 +3102,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-162. <a name="game-speedbreaker-carbon"></a>**Need for Speed: Carbon · SpeedBreaker Carbon**
+165. <a name="game-speedbreaker-carbon"></a>**Need for Speed: Carbon · SpeedBreaker Carbon**
 
      <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="https://raw.githubusercontent.com/SpeedBreakerProject/speedbreaker-carbon/main/assets/screenshots/speedbreaker-carbon-20-16x10-canyon-duel.jpg" width="760" alt="Author’s Mac Canyon Duel screenshot; the upstream image has a blurred licence plate"></a>
 
@@ -3060,7 +3120,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-163. <a name="game-legaia"></a>**Legend of Legaia**
+166. <a name="game-legaia"></a>**Legend of Legaia**
 
      <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="https://raw.githubusercontent.com/AndrewAltimit/legend-of-legaia-re/main/site/assets/hero-montage.webp" width="760" alt="Project image supplied by the author"></a>
 
@@ -3078,7 +3138,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-164. <a name="game-newshoes"></a>**Command &amp; Conquer: Zero Hour · NewShoes**
+167. <a name="game-newshoes"></a>**Command &amp; Conquer: Zero Hour · NewShoes**
 
      <a href="https://github.com/Agusx1211/NewShoes/blob/main/README.md"><img src="assets/screenshots/newshoes-entry.jpg" width="760" alt="Current game-data import launcher"></a>
 
@@ -3096,7 +3156,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-165. <a name="game-th095"></a>**Touhou 9.5: Shoot the Bullet**
+168. <a name="game-th095"></a>**Touhou 9.5: Shoot the Bullet**
 
      <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th095/main/resources/title-screen.jpg" width="760" alt="Upstream title screen"></a>
 
@@ -3114,7 +3174,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-166. <a name="game-tmb-bozos"></a>**Twisted Metal: Black · The Bozos**
+169. <a name="game-tmb-bozos"></a>**Twisted Metal: Black · The Bozos**
 
      <a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/screenshots/tmb-bozos.jpg" width="760" alt="Junkyard match screenshot from the upstream port"></a>
 
@@ -3132,7 +3192,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-167. <a name="game-timesplitters2-native"></a>**TimeSplitters 2 · Native PC Port**
+170. <a name="game-timesplitters2-native"></a>**TimeSplitters 2 · Native PC Port**
 
      <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/screenshots/timesplitters2-native.jpg" width="760" alt="Upstream screenshot of the Siberia level"></a>
 
@@ -3150,7 +3210,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-168. <a name="game-gran-turismo-4-regpu"></a>**Gran Turismo 4 · ReGPU**
+171. <a name="game-doom-eternal-recomp"></a>**DOOM Eternal · Apple Silicon Recomp**
+
+     <a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/screenshots/doom-eternal-recomp.jpg" width="760" alt="In-game cutscene captured by the project author on Apple M5"></a>
+
+     <sub>In-game cutscene captured by the project author on Apple M5 <a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/docs/screenshot.jpg">Image source</a></sub>
+
+     A native Mac port with Metal rendering for fast-paced combat across Hell and Earth.
+
+     **Platforms:** Apple Silicon Mac, macOS 15 or later; author-tested on M5
+
+     **Run:** Use the release installer to build from the installed original, then open the app in Applications. Manual builds require the macOS 26 SDK, Python 3 and SPIRV-Cross.
+
+     **Required files:** Your own complete Windows installation of DOOM Eternal from Steam or GOG.
+
+     [**Build instructions**](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions) · [Project source](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) · [Download release](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/releases/tag/v1.0.0)
+
+     [↑ Back to directory](#game-index)
+
+172. <a name="game-gran-turismo-4-regpu"></a>**Gran Turismo 4 · ReGPU**
 
      <a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/screenshots/gran-turismo-4-regpu.jpg" width="760" alt="Capri race captured by the project author with computer-controlled driving"></a>
 
@@ -3164,11 +3242,11 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      **Required files:** Your own USA PS2 Gran Turismo 4 v1.01 ISO (SCUS-97328) matching the upstream checksum.
 
-     [**Build instructions**](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building) · [Project source](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) · [Download release](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.1.2-beta)
+     [**Build instructions**](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building) · [Project source](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) · [Download release](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.2.2-beta)
 
      [↑ Back to directory](#game-index)
 
-169. <a name="game-segasonic-native"></a>**SegaSonic The Hedgehog · native port**
+173. <a name="game-segasonic-native"></a>**SegaSonic The Hedgehog · native port**
 
      <a href="https://github.com/cheviman/segasonic-port/blob/main/README.md"><img src="https://raw.githubusercontent.com/cheviman/segasonic-port/main/docs/screenshots/volcanic_vault.png" width="760" alt="Gameplay image supplied by the upstream project"></a>
 
@@ -3186,7 +3264,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-170. <a name="game-xmen2-pc"></a>**X-Men 2: Clone Wars · XMen2 PC**
+174. <a name="game-xmen2-pc"></a>**X-Men 2: Clone Wars · XMen2 PC**
 
      <a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/crabsmack/xmen2-pc/main/docs/media/magneto.png" width="760" alt="Upstream gameplay screenshot featuring Magneto"></a>
 
@@ -3204,7 +3282,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-171. <a name="game-glassline"></a>**Mirror’s Edge for iPad · Glassline**
+175. <a name="game-glassline"></a>**Mirror’s Edge for iPad · Glassline**
 
      <a href="https://github.com/MoonCellar-Team/Glassline/blob/main/README.md"><img src="https://raw.githubusercontent.com/MoonCellar-Team/Glassline/main/docs/screenshots/rooftop-jump.jpg" width="760" alt="Upstream rooftop jump screenshot"></a>
 
@@ -3222,7 +3300,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-172. <a name="game-precursor"></a>**Jak and Daxter trilogy · Precursor**
+176. <a name="game-precursor"></a>**Jak and Daxter trilogy · Precursor**
 
      <a href="https://github.com/thebardockgames/Precursor/blob/master/README.md"><img src="https://raw.githubusercontent.com/thebardockgames/Precursor/master/docs/img/precursor/estante-horizontal.jpg" width="760" alt="Upstream game launcher screenshot"></a>
 
@@ -3240,7 +3318,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-173. <a name="game-grandia3-pc"></a>**Grandia III · PC recompilation**
+177. <a name="game-grandia3-pc"></a>**Grandia III · PC recompilation**
 
      <a href="https://github.com/GranasSabre/Grandia3-PC/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVjyGNBWgAAYi7L?format=jpg&amp;name=small" width="760" alt="Game preview supplied by the discovery post"></a>
 
@@ -3258,7 +3336,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-174. <a name="game-openkingdoms"></a>**Total Annihilation: Kingdoms · OpenKingdoms**
+178. <a name="game-openkingdoms"></a>**Total Annihilation: Kingdoms · OpenKingdoms**
 
      <a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenKingdoms/OpenKingdoms/main/docs/img/fortress-classic.jpg" width="760" alt="Project image supplied by the author"></a>
 
@@ -3276,7 +3354,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-175. <a name="game-condemned2-bloodier"></a>**Condemned 2: Bloodshot · Bloodier Edition**
+179. <a name="game-condemned2-bloodier"></a>**Condemned 2: Bloodshot · Bloodier Edition**
 
      <a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain"><img src="assets/screenshots/condemned2-launcher.png" width="760" alt="Early launcher screenshot from the project author"></a>
 
@@ -3294,7 +3372,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-176. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows recompilation**
+180. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows recompilation**
 
      <a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md"><img src="https://raw.githubusercontent.com/anishchandra24/NHL2K8-Recompiled/main/docs/screenshots/03-in-game.png" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -3312,7 +3390,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-177. <a name="game-project-stonehenge"></a>**Ace Combat 04 · ProjectStonehenge**
+181. <a name="game-project-stonehenge"></a>**Ace Combat 04 · ProjectStonehenge**
 
      <a href="https://github.com/Onaga00/ProjectStonehenge/blob/main/README.md"><img src="https://raw.githubusercontent.com/Onaga00/ProjectStonehenge/main/docs/images/screenshot.png" width="760" alt="Upstream air-combat screenshot"></a>
 
@@ -3330,7 +3408,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-178. <a name="game-wasteland-recomp"></a>**Tony Hawk’s American Wasteland · Wasteland Recomp**
+182. <a name="game-wasteland-recomp"></a>**Tony Hawk’s American Wasteland · Wasteland Recomp**
 
      <a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide"><img src="assets/screenshots/wasteland-recomp.png" width="760" alt="Skateboarding screenshot from the project author"></a>
 
@@ -3348,7 +3426,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-179. <a name="game-openciv2"></a>**Civilization II Multiplayer Gold · OpenCiv2**
+183. <a name="game-openciv2"></a>**Civilization II Multiplayer Gold · OpenCiv2**
 
      <a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="https://raw.githubusercontent.com/richardpenman/civ2/main/docs/screenshots/city.png" width="760" alt="Upstream city management screenshot"></a>
 
@@ -3366,7 +3444,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-180. <a name="game-igi-re"></a>**Project I.G.I. · IGI-RE**
+184. <a name="game-igi-re"></a>**Project I.G.I. · IGI-RE**
 
      <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="https://raw.githubusercontent.com/slickdaddyy/IGI-RE/main/docs/media/igi.jpg" width="760" alt="Game preview supplied by the upstream README"></a>
 
@@ -3384,7 +3462,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-181. <a name="game-dreams-recomp"></a>**Dreams to Reality · Recompiled**
+185. <a name="game-dreams-recomp"></a>**Dreams to Reality · Recompiled**
 
      <a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="https://raw.githubusercontent.com/jlagedo/dreams-to-reality-re/main/docs/demo.jpg" width="760" alt="First-level screenshot from the author’s recompilation"></a>
 
@@ -3402,7 +3480,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-182. <a name="game-dsouls-nx"></a>**Demon’s Souls · DSouls NX Public Preview**
+186. <a name="game-dsouls-nx"></a>**Demon’s Souls · DSouls NX Public Preview**
 
      <a href="https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/BUILDING.md"><img src="assets/screenshots/dsouls-nx.jpg" width="760" alt="Tutorial passage captured by the author on a Switch"></a>
 
@@ -3420,7 +3498,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-183. <a name="game-rush2049"></a>**San Francisco Rush 2049 · Recompiled**
+187. <a name="game-rush2049"></a>**San Francisco Rush 2049 · Recompiled**
 
      <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/screenshots/rush2049-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3438,7 +3516,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-184. <a name="game-kirby-air-ride"></a>**Kirby Air Ride · Recompiled**
+188. <a name="game-kirby-air-ride"></a>**Kirby Air Ride · Recompiled**
 
      <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/sonsegajp/Kirby-Air-Ride-Recompiled/master/docs/images/16x9_city1.jpg" width="760" alt="Upstream 16:9 City Trial gameplay screenshot"></a>
 
@@ -3456,7 +3534,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-185. <a name="game-muppet-racemania"></a>**Muppet RaceMania · Recompiled**
+189. <a name="game-muppet-racemania"></a>**Muppet RaceMania · Recompiled**
 
      <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/TekRantGaming/muppet-racemania-recompiled/main/docs/images/race-1.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
 
@@ -3474,7 +3552,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-186. <a name="game-strikers-charged-vita"></a>**Mario Strikers Charged · PS Vita**
+190. <a name="game-strikers-charged-vita"></a>**Mario Strikers Charged · PS Vita**
 
      <a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/CBOC-Vita-Lab/strikers-charged-vita/main/store/screenshots/gameplay-vita.png" width="760" alt="Upstream PS Vita match screenshot"></a>
 
@@ -3492,7 +3570,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-187. <a name="game-stunt-race-fx-mabec"></a>**Stunt Race FX · Mabec enhanced port**
+191. <a name="game-stunt-race-fx-mabec"></a>**Stunt Race FX · Mabec enhanced port**
 
      <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="https://raw.githubusercontent.com/Mabec-games/Stunt-Race-FX-DECOMP/main/docs/media/smooth-1.gif" width="760" alt="Racing animation supplied by the author’s README"></a>
 
@@ -3510,7 +3588,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-188. <a name="game-mc3-web"></a>**Midnight Club 3: DUB Edition Remix · mc3-web**
+192. <a name="game-mc3-web"></a>**Midnight Club 3: DUB Edition Remix · mc3-web**
 
      <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/screenshots/mc3-web.jpg" width="760" alt="Game image shared in The Gaming Emporium post"></a>
 
@@ -3528,7 +3606,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-189. <a name="game-deus-ex-aerugo"></a>**Deus Ex · Aerugo**
+193. <a name="game-deus-ex-aerugo"></a>**Deus Ex · Aerugo**
 
      <a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/screenshots/deus-ex-aerugo.jpg" width="760" alt="Game footage thumbnail from the demo video linked by the author"></a>
 
@@ -3546,7 +3624,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-190. <a name="game-virtua-cop-2-web"></a>**Virtua Cop 2 · Web and Linux Port**
+194. <a name="game-silent-hill-4-xbox-recomp"></a>**Silent Hill 4: The Room · Xbox Recomp**
+
+     <a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building"><img src="assets/screenshots/silent-hill-4-xbox-recomp.png" width="760" alt="In-game hallway screenshot from the project author"></a>
+
+     <sub>In-game hallway screenshot from the project author <a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/docs/screenshots/hallway.png">Image source</a></sub>
+
+     Explore Henry’s sealed apartment and the worlds it leads to. This port brings the original Xbox version to modern Windows with Direct3D 12 rendering.
+
+     **Platforms:** 64-bit Windows with a Direct3D 12 GPU
+
+     **Run:** Extract the release, place your original files in assets, and run sh4.exe. For a source build, use Visual Studio 2022 with the C++, Clang and CMake tools, then run build.bat.
+
+     **Required files:** Your own original Xbox disc image or extracted files including default.xbe. Source builds need the extracted files.
+
+     [**Build instructions**](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building) · [Project source](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) · [Download release](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/releases/tag/v0.2.0)
+
+     [↑ Back to directory](#game-index)
+
+195. <a name="game-virtua-cop-2-web"></a>**Virtua Cop 2 · Web and Linux Port**
 
      <a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/screenshots/virtua-cop-2-web.jpg" width="760" alt="Screenshot of the current browser file import page"></a>
 
@@ -3564,7 +3660,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-191. <a name="game-ultima6"></a>**Ultima VI — Amiga port**
+196. <a name="game-ultima6"></a>**Ultima VI — Amiga port**
 
      <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/screenshots/ultima6-setup.jpg" width="760" alt="Setup screen"></a>
 
@@ -3582,7 +3678,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-192. <a name="game-gunzrs"></a>**GunZ: The Duel · GunZRs**
+197. <a name="game-gunzrs"></a>**GunZ: The Duel · GunZRs**
 
      <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenRsG/GunZRs/main/docs/media/menu.jpg" width="760" alt="Project image supplied by the author"></a>
 
@@ -3600,7 +3696,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-193. <a name="game-alice-web"></a>**American McGee’s Alice · Alice Web**
+198. <a name="game-alice-web"></a>**American McGee’s Alice · Alice Web**
 
      <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="https://raw.githubusercontent.com/looking-glass-project/LookingGlass/main/docs/media/gameplay/story-poster.jpg" width="760" alt="Recorded-footage poster from the upstream Looking Glass engine"></a>
 
@@ -3618,7 +3714,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-194. <a name="game-tropico1-recomp"></a>**Tropico · Tropico1Recomp**
+199. <a name="game-tropico1-recomp"></a>**Tropico · Tropico1Recomp**
 
      <a href="https://github.com/twitchplayskh/Tropico1Recomp/blob/5df7a492c4e83ac870f3e9b425a27ba62d1d7095/README.md#building-from-source"><img src="assets/screenshots/tropico1-recomp.png" width="760" alt="Widescreen island screenshot from the project author"></a>
 
@@ -3636,7 +3732,25 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-195. <a name="game-conker-web"></a>**Conker&#x27;s Bad Fur Day · n64hub web fork**
+200. <a name="game-the-beatles-rock-band-recomp"></a>**The Beatles: Rock Band · Recomp**
+
+     <a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md"><img src="assets/screenshots/the-beatles-rock-band-recomp.jpg" width="760" alt="Ultrawide guitar gameplay screenshot from the project author"></a>
+
+     <sub>Ultrawide guitar gameplay screenshot from the project author <a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/images/gameplay.jpg">Image source</a></sub>
+
+     Play guitar, drum or sing along to the Beatles in a recompilation of the Xbox 360 game for modern Windows.
+
+     **Platforms:** Windows 10/11 x64 with a Vulkan-capable GPU
+
+     **Run:** Install or unpack the release, open the launcher and select your disc image. For a source build, use LLVM/Clang, the Windows SDK, CMake, Ninja and Python 3.
+
+     **Required files:** Your own USA or European Xbox 360 disc image. Source builds need the extracted files including default.xex.
+
+     [**Build instructions**](https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md) · [Project source](https://github.com/ElGuslml/TBRBRecomp) · [Download release](https://github.com/ElGuslml/TBRBRecomp/releases/tag/v0.1.1)
+
+     [↑ Back to directory](#game-index)
+
+201. <a name="game-conker-web"></a>**Conker&#x27;s Bad Fur Day · n64hub web fork**
 
      <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/screenshots/conker-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3654,7 +3768,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-196. <a name="game-diablo2-rust-wasm"></a>**Diablo II · Rust/WASM prototype**
+202. <a name="game-diablo2-rust-wasm"></a>**Diablo II · Rust/WASM prototype**
 
      <a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="https://raw.githubusercontent.com/shpaw415/diablo2-wasm/master/docs/game-e2e.png" width="760" alt="Upstream prototype screenshot"></a>
 
@@ -3672,7 +3786,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-197. <a name="game-dark-colony"></a>**Open Dark Colony**
+203. <a name="game-dark-colony"></a>**Open Dark Colony**
 
      <a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/screenshots/dark-colony-import.jpg" width="760" alt="File import screen"></a>
 
@@ -3690,7 +3804,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-198. <a name="game-web-generalsx"></a>**GeneralsX Web · Zero Hour**
+204. <a name="game-web-generalsx"></a>**GeneralsX Web · Zero Hour**
 
      <a href="https://github.com/origami-ltd/wasm-generals"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-generals-zero-hour.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
 
@@ -3708,7 +3822,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-199. <a name="game-wow-shadowfang-slice"></a>**WoW: Shadowfang Keep · Standalone slice**
+205. <a name="game-wow-shadowfang-slice"></a>**WoW: Shadowfang Keep · Standalone slice**
 
      <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="https://raw.githubusercontent.com/wubing733-prog/wow-mobile-ios/main/docs/screenshot.png" width="760" alt="Author-supplied screenshot of the single-scene demo"></a>
 
@@ -3724,7 +3838,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-200. <a name="game-banjo-web"></a>**Banjo-Kazooie · n64hub web fork**
+206. <a name="game-banjo-web"></a>**Banjo-Kazooie · n64hub web fork**
 
      <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/banjo-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3742,7 +3856,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-201. <a name="game-zelda-web"></a>**The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork**
+207. <a name="game-zelda-web"></a>**The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork**
 
      <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/zelda-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3760,7 +3874,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-202. <a name="game-dk64-web"></a>**Donkey Kong 64 · n64hub web fork**
+208. <a name="game-dk64-web"></a>**Donkey Kong 64 · n64hub web fork**
 
      <a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/dk64-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
 
@@ -3778,7 +3892,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-203. <a name="game-chessmaster-web"></a>**Chessmaster 9000 · Chessmaster-Web**
+209. <a name="game-chessmaster-web"></a>**Chessmaster 9000 · Chessmaster-Web**
 
      <a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVS6GTsbcAAzxDm?format=jpg&amp;name=small" width="760" alt="Project preview from the author’s post"></a>
 
@@ -3796,7 +3910,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-204. <a name="game-dicing-knight"></a>**Dicing Knight. · Native recompilation**
+210. <a name="game-dicing-knight"></a>**Dicing Knight. · Native recompilation**
 
      <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/aoxzh/dicing-knight-static-recomp/main/docs/screenshots/tower-interior.png" width="760" alt="Tower-interior screenshot from the author’s native Windows build"></a>
 
@@ -3814,7 +3928,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-205. <a name="game-holiday-island-port"></a>**Holiday Island · Source Port**
+211. <a name="game-holiday-island-port"></a>**Holiday Island · Source Port**
 
      <a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/README.md#building"><img src="assets/screenshots/holiday-island-port.jpg" width="760" alt="Tutorial island screenshot from the port author"></a>
 
@@ -3832,7 +3946,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-206. <a name="game-max-payne-re"></a>**Max Payne · WebAssembly Recompilation**
+212. <a name="game-max-payne-re"></a>**Max Payne · WebAssembly Recompilation**
 
      <a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/screenshots/max-payne-re.jpg" width="760" alt="Parking garage screenshot from the project author"></a>
 
@@ -3850,7 +3964,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-207. <a name="game-skyroads-definitive"></a>**SkyRoads · Definitive**
+213. <a name="game-skyroads-definitive"></a>**SkyRoads · Definitive**
 
      <a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/screenshots/skyroads-definitive.png" width="760" alt="Enhanced 3D view of Road 10 from the project author"></a>
 
@@ -3868,7 +3982,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 
      [↑ Back to directory](#game-index)
 
-208. <a name="game-drig"></a>**Race Driver: GRID (2008) · DRIG**
+214. <a name="game-drig"></a>**Race Driver: GRID (2008) · DRIG**
 
      <a href="https://github.com/PipeKnight/drig-race-driver"><img src="https://github.com/user-attachments/assets/f46aebc0-85d4-422a-9b75-f2b3b9c99744" width="760" alt="Gameplay capture from the DRIG project"></a>
 
